@@ -26,21 +26,21 @@ import { execSync } from "child_process";
 
 const NEW_BLOGS = [
   // --- EXAMPLE 1: IVF DOCTOR IN INDIA BLOG (Goes to centerblogs.json) ---
-  {
-    category: "Ivf doctor in india",
-    id: "best-ivf-doctor-in-jammu",
-    hometitle: "Best IVF Doctor in Jammu", // Appears in Home Page Dropdown
-    title: "Best IVF Doctor in Jammu: A Complete Guide to Choosing the Right Fertility Specialist",
-    slug: "best-ivf-doctor-in-jammu",
-    contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/best-ivf-doctor-in-jammu.png",
-    readTime: "12 min read",
-    date: "November 27, 2026",
-    // 👇 Put the doctor names here! Their card with photo & profile link will be auto-inserted after 3rd paragraph
-    doctors: [
-      "Dr Sunita Jamwal"
-    ]
-  },
+  // {
+  //   category: "Ivf doctor in india",
+  //   id: "best-ivf-doctor-in-jammu",
+  //   hometitle: "Best IVF Doctor in Jammu", // Appears in Home Page Dropdown
+  //   title: "Best IVF Doctor in Jammu: A Complete Guide to Choosing the Right Fertility Specialist",
+  //   slug: "best-ivf-doctor-in-jammu",
+  //   contentFile: "scripts/blog-content/dummy-blog.html",
+  //   image: "/assets/img/Blogs/best-ivf-doctor-in-jammu.png",
+  //   readTime: "12 min read",
+  //   date: "November 27, 2026",
+  //   // 👇 Put the doctor names here! Their card with photo & profile link will be auto-inserted after 3rd paragraph
+  //   doctors: [
+  //     "Dr Sunita Jamwal"
+  //   ]
+  // },
 
   // --- EXAMPLE 2: IVF COST ENTRY (Goes to ivfcost.json) ---
   // {
@@ -58,18 +58,18 @@ const NEW_BLOGS = [
   // },
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
-  // {
-  //   id: "iui-cost-in-guwahati",
-  //   title: "IUI Cost in Guwahati: Treatment, Procedure, Factors and What to Expect",
-  //   excerpt: "Trying for a baby for months or years without succeeding is often stressful...",
-  //   contentFile: "scripts/blog-content/dummy-blog.html",
-  //   image: "/assets/img/Blogs/iui-cost-in-guwahati.png",
-  //   date: "November 03, 2026",
-  //   author: "Dr. Julie Chhawchharia",
-  //   category: "Fertility",            
-  //   readTime: "11 min read",
-  //   slug: "iui-cost-in-guwahati"
-  // }
+  {
+    id: "irregular-menstrual-cycle",
+    title: "Irregular Menstrual Cycle: Causes, Symptoms, Treatment and When to See a Doctor",
+    excerpt: "A menstrual cycle does not always arrive on the same date each month. A few days of variation can be normal, but when periods frequently become unpredictable, unusually long, very short, or unusually light, it might also indicate an irregular menstrual cycle. Women experience changes in their periods at different stages of life.",
+    contentFile: "scripts/blog-content/dummy-blog.html",
+    image: "/assets/img/Blogs/irregular-menstrual-cycle.png",
+    date: "November 28, 2026",
+    author: "Dr. Debilina Roy",
+    category: "Women's Health",            
+    readTime: "13 min read",
+    slug: "irregular-menstrual-cycle"
+  }
 ];
 
 // =======================
