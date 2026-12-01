@@ -28,6 +28,13 @@ export function middleware(request) {
     return NextResponse.redirect('https://soisurgicalcentre.seedsofinnocens.com/', 301);
   }
 
+  // 3. Redirect legacy /ivf-doctor listing page to /ivf-doctors/ (keep /ivf-doctor/<slug> intact)
+  if (pathname === '/ivf-doctor' || pathname === '/ivf-doctor/') {
+    const url = request.nextUrl.clone();
+    url.pathname = '/ivf-doctors/';
+    return NextResponse.redirect(url, 301);
+  }
+
   return NextResponse.next();
 }
 

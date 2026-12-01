@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "irregular-menstrual-cycle",
-    title: "Irregular Menstrual Cycle: Causes, Symptoms, Treatment and When to See a Doctor",
-    excerpt: "A menstrual cycle does not always arrive on the same date each month. A few days of variation can be normal, but when periods frequently become unpredictable, unusually long, very short, or unusually light, it might also indicate an irregular menstrual cycle. Women experience changes in their periods at different stages of life.",
+    id: "aiims-delhi-performs-india’s-first-open-fetal-surgery-for-spinal-defect",
+    title: "AIIMS Delhi Performs India’s First Open Fetal Surgery for Spinal Defect",
+    excerpt: "In Indian fetal medicine a remarkable milestone has brought a new dimension to the treatment of certain congenital conditions before birth. AIIMS Delhi has reportedly performed India’s first open fetal surgery to repair a severe spinal defect in an unborn baby at 25 weeks of pregnancy.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/irregular-menstrual-cycle.png",
-    date: "November 28, 2026",
-    author: "Dr. Debilina Roy",
-    category: "Women's Health",            
-    readTime: "13 min read",
-    slug: "irregular-menstrual-cycle"
+    image: "/assets/img/Blogs/aiims-delhi-performs-india’s-first-open-fetal-surgery-for-spinal-defect.png",
+    date: "November 30, 2026",
+    author: "Admin",
+    category: "Pregnancy",            
+    readTime: "10 min read",
+    slug: "aiims-delhi-performs-india’s-first-open-fetal-surgery-for-spinal-defect"
   }
 ];
 
@@ -131,7 +131,7 @@ function getDoctorProfilePath(doctor) {
     'dr-ranjana-mishra-ivf-specialist',
   ]);
   const doctorSlug = doctor?.newSlug || `${doctor?.slug}-ivf-specialist`;
-  if (!doctorSlug) return '/ivf-doctor';
+  if (!doctorSlug) return '/ivf-doctors';
   const basePath = GENETIC_EXPERT_SLUGS.has(doctorSlug) ? '/genetic-expert' : '/ivf-doctor';
   return `${basePath}/${doctorSlug}`;
 }

@@ -587,7 +587,7 @@ export default function DrGauriAgarwalPage() {
 
           <nav className={footerStyles.footerNav} aria-label="Quick Links">
             <h2>Quick Links</h2>
-            <Link href="/ivf-doctor/">Our Doctors</Link>
+            <Link href="/ivf-doctors/">Our Doctors</Link>
             <Link href="/contact/centre-locator/">Our Centres</Link>
             <Link href="/contact/careers/">Careers</Link>
             <Link href="/contact/feedback/">Feedback</Link>

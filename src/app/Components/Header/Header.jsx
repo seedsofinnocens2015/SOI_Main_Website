@@ -556,7 +556,7 @@ const Header = ({ isTopBar, variant }) => {
         megaMenuCategories: [
           {
             label: 'All IVF Specialists',
-            href: '/ivf-doctor',
+            href: '/ivf-doctors',
           },
           {
             label: 'Maternal–Fetal Medicine Specialists',

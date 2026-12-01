@@ -587,50 +587,7 @@
     ],
     "newSlug": "dr-pratik-kakani-gynae-endoscopy"
   },
-  {
-    "slug": "dr-disha-datta",
-    "uspTitle": "Best IVF Specialist in Lucknow <br /> <span class=\"cs_accent_color\">Dr. Disha Datta</span>",
-    "headerImage": "/assets/img/Doctor-Headers/disha.webp",
-    "name": "Dr. Disha Datta",
-    "subtitle": "IVF Consultant",
-    "image": "/assets/img/Doctors/disha.jpg",
-    "description": [
-      "Dr. Disha Datta Choudhary is one of the best IVF specialists in gynecology and obstetrics. Also, she is an expert in her field and brings a profound wealth of knowledge. She is working as an IVF specialist at Seeds of Innocens IVF in Lucknow."
-    ],
-    "location": "Lucknow - Uttar Pradesh",
-    "email": "drdishadatta@seedsofinnocens.com",
-    "qualification": "MBBS, MS (Obstetrics & Gynecology), Fellowship in Reproductive Medicine",
-    "specialization": "IVF, Advanced Fertility Treatments, Complex Cases",
-    "experience": "10+ years",
-    "workExperience": [
-      "With more than 10 years of experience, she has a powerful background and knowledge in gynecology and reproductive medicine.",
-      "She also served as an IVF consultant at Birla Fertility & IVF Centre and Iswarya Fertility Centre."
-    ],
-    "education": [
-      "Dr. Disha has completed her MS degree in obstetrics & gynecology from Vinayaka Missions and Research Foundation. She has done her Fellowship in Minimal Access Surgery.",
-      "Also, She has also done her Fellowship in IVF & Reproductive Medicine from Max Hospital, New Delhi."
-    ],
-    "awards": [],
-    "progressBars": [
-      {
-        "label": "IVF Procedures",
-        "percentage": 84
-      },
-      {
-        "label": "Patient Satisfaction",
-        "percentage": 91
-      },
-      {
-        "label": "Success Rate",
-        "percentage": 74
-      },
-      {
-        "label": "Clinical Expertise",
-        "percentage": 82
-      }
-    ],
-    "newSlug": "dr-disha-datta-choudhury-ivf-specialist"
-  },
+
   {
     "slug": "dr-aiman-akram",
     "uspTitle": "Best IVF Specialist in Agra <br /> <span class=\"cs_accent_color\">Dr. Aiman Akram</span>",

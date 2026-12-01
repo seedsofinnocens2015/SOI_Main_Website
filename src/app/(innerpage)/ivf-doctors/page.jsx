@@ -10,7 +10,7 @@ import { getSeoMetadata } from '@/app/utils/seoMetadata';
 
 export async function generateMetadata() {
   return getSeoMetadata({
-    pageUrl: '/ivf-doctor',
+    pageUrl: '/ivf-doctors',
     hierarchyCandidates: [['Doctors'], []],
   });
 }

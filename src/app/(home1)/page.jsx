@@ -144,7 +144,7 @@ const heroData = {
     imageUrl: '/assets/img/cta_img_12.png',
     title: 'Meet Our Team of Trained Certified Doctors.',
     subtitle: 'Our experienced fertility specialists are dedicated to providing personalized care and support throughout your journey.',
-    buttonUrl: '/ivf-doctor',
+    buttonUrl: '/ivf-doctors',
     buttonText: 'Our Doctors',
   };
   
