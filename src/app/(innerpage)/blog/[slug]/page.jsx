@@ -7,6 +7,7 @@ import AccentHeading from '@/app/Components/AccentHeading';
 import BlogFaqAccordion from '@/app/Components/BlogFaqAccordion';
 import { extractFaqsFromBlogHtml } from '@/app/utils/blogFaqParser';
 import blogsData from '@/app/data/blogs.json';
+import { decodeRouteSlug } from '@/app/utils/blogsData';
 import { getAssetPath } from '@/app/utils/assetPath';
 import { accentHeadingsInHtml } from '@/app/utils/accentHeadingsInHtml';
 import { getBlogPostMetadata } from '@/app/utils/blogSeo';
@@ -22,7 +23,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const { slug } = await params;
+  const { slug: rawSlug } = await params;
+  const slug = decodeRouteSlug(rawSlug);
   const blog = blogsData.blogs.find((item) => item.slug === slug);
   if (!blog) {
     const costItem = getIvfCostBySlug(slug);
@@ -57,7 +59,7 @@ const getCategoryRoute = (category) => {
 
 const BlogDetailPage = async ({ params }) => {
   const resolvedParams = await params;
-  const slug = resolvedParams?.slug;
+  const slug = decodeRouteSlug(resolvedParams?.slug);
 
   const blog = blogsData.blogs.find((b) => b.slug === slug);
   const doctor = blog && blog.author?.toLowerCase() !== 'admin'

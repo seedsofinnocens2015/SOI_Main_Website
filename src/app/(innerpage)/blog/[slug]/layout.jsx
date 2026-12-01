@@ -1,8 +1,9 @@
 import SeoRawHead from '@/app/Components/SeoRawHead';
+import { decodeRouteSlug } from '@/app/utils/blogsData';
 
 export default async function BlogSeoLayout({ children, params }) {
   const resolvedParams = await params;
-  const slug = resolvedParams?.slug;
+  const slug = decodeRouteSlug(resolvedParams?.slug);
 
   return (
     <>
