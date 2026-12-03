@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "aiims-delhi-performs-india’s-first-open-fetal-surgery-for-spinal-defect",
-    title: "AIIMS Delhi Performs India’s First Open Fetal Surgery for Spinal Defect",
-    excerpt: "In Indian fetal medicine a remarkable milestone has brought a new dimension to the treatment of certain congenital conditions before birth. AIIMS Delhi has reportedly performed India’s first open fetal surgery to repair a severe spinal defect in an unborn baby at 25 weeks of pregnancy.",
+    id: "watery-discharge-during-pregnancy",
+    title: "AWatery Discharge During Pregnancy: What It Means and When to Seek Medical Care",
+    excerpt: "Watery discharge during pregnancy is quite a normal phenomenon, but in some instances, it may be a cause for concern. During pregnancy, there is an increase in hormonal levels and an increase in the blood flow to the vaginal region.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/aiims-delhi-performs-india’s-first-open-fetal-surgery-for-spinal-defect.png",
-    date: "November 30, 2026",
+    image: "/assets/img/Blogs/watery-discharge-during-pregnancy.png",
+    date: "December 02, 2026",
     author: "Admin",
     category: "Pregnancy",            
-    readTime: "10 min read",
-    slug: "aiims-delhi-performs-india’s-first-open-fetal-surgery-for-spinal-defect"
+    readTime: "11 min read",
+    slug: "watery-discharge-during-pregnancy"
   }
 ];
 
