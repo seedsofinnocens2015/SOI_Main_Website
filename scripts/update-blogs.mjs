@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "watery-discharge-during-pregnancy",
-    title: "AWatery Discharge During Pregnancy: What It Means and When to Seek Medical Care",
-    excerpt: "Watery discharge during pregnancy is quite a normal phenomenon, but in some instances, it may be a cause for concern. During pregnancy, there is an increase in hormonal levels and an increase in the blood flow to the vaginal region.",
+    id: "white-discharge-during-pregnancy",
+    title: ">White Discharge During Pregnancy: Is It Normal and When Should You Worry ?",
+    excerpt: "Discharge during pregnancy is quite common and can be considered as a natural response of the body to the hormonal changes that occur during pregnancy. Increased hormone production and increased blood flow to the vagina may cause an increase in discharge.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/watery-discharge-during-pregnancy.png",
-    date: "December 02, 2026",
-    author: "Admin",
+    image: "/assets/img/Blogs/white-discharge-during-pregnancy.png",
+    date: "December 03, 2026",
+    author: "Dr. Nivedita Nehal",
     category: "Pregnancy",            
     readTime: "11 min read",
-    slug: "watery-discharge-during-pregnancy"
+    slug: "white-discharge-during-pregnancy"
   }
 ];
 
