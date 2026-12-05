@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "white-discharge-during-pregnancy",
-    title: ">White Discharge During Pregnancy: Is It Normal and When Should You Worry ?",
-    excerpt: "Discharge during pregnancy is quite common and can be considered as a natural response of the body to the hormonal changes that occur during pregnancy. Increased hormone production and increased blood flow to the vagina may cause an increase in discharge.",
+    id: "icsi-cost-in-delhi",
+    title: "ICSI Cost in Delhi: Treatment Price, Procedure Charges and Factors Affecting Cost",
+    excerpt: "Planning fertility treatment can bring many questions, especially when it comes to understanding the expenses involved. If your doctor has suggested ICSI, one of your first concerns might be the ICSI cost in Delhi and what the complete treatment package includes.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/white-discharge-during-pregnancy.png",
-    date: "December 03, 2026",
-    author: "Dr. Nivedita Nehal",
-    category: "Pregnancy",            
-    readTime: "11 min read",
-    slug: "white-discharge-during-pregnancy"
+    image: "/assets/img/Blogs/icsi-cost-in-delhi.png",
+    date: "December 04, 2026",
+    author: "Dr. Lisha Singh",
+    category: "IVF Process",            
+    readTime: "10 min read",
+    slug: "icsi-cost-in-delhi"
   }
 ];
 
