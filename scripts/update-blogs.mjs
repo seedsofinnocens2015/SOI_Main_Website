@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-gurgaon",
-    title: "ICSI Cost in Gurgaon: Treatment Price, Procedure, Factors and What to Expect",
-    excerpt: "Having a baby may not always be easy and there can be instances where couples may face problems in conceiving due to various reasons. Thanks to the developments in the field of reproductive medicine, today, procedures such as Intracytoplasmic Sperm Injection (ICSI) have made it possible for many such couples to pursue parenthood.",
+    id: "icsi-cost-in-denmark",
+    title: "ICSI Cost in Denmark: Treatment Price, Procedure, Factors and What to Expect",
+    excerpt: "Planning fertility treatment can bring many questions, especially when it comes to understanding the expenses involved. If your doctor has suggested ICSI, one of your first concerns might be the ICSI cost in Delhi",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-gurgaon.png",
-    date: "December 05, 2026",
+    image: "/assets/img/Blogs/icsi-cost-in-denmark.png",
+    date: "December 08, 2026",
     author: "Dr. Aditi Bhatnagar",
     category: "IVF Process",            
     readTime: "13 min read",
-    slug: "icsi-cost-in-gurgaon"
+    slug: "icsi-cost-in-denmark"
   }
 ];
 
