@@ -178,213 +178,213 @@ const Page = () => {
                     </p>
                   </div>
 
-                {error && (
-                  <div
-                    style={{
-                      padding: '12px 16px',
-                      backgroundColor: '#fee',
-                      border: '1px solid #fcc',
-                      borderRadius: '8px',
-                      marginBottom: '24px',
-                      color: '#c33',
-                      fontSize: '14px',
-                    }}
-                  >
-                    {error}
-                  </div>
-                )}
+                  {error && (
+                    <div
+                      style={{
+                        padding: '12px 16px',
+                        backgroundColor: '#fee',
+                        border: '1px solid #fcc',
+                        borderRadius: '8px',
+                        marginBottom: '24px',
+                        color: '#c33',
+                        fontSize: '14px',
+                      }}
+                    >
+                      {error}
+                    </div>
+                  )}
 
-                <div>
-                  <h4 style={{ fontSize: '20px', marginBottom: '4px' }}>International Patient Details</h4>
-                  <p style={{ marginBottom: '24px', fontSize: '14px', color: 'var(--body-color)' }}>
-                    Share your details and our international care team will contact you shortly.
-                  </p>
-                  <div className="row cs_gap_y_30">
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Full Name <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="text"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        placeholder="Enter your full name"
-                        className="cs_form_field"
-                      />
-                    </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Phone Number <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        placeholder="Phone number with country code"
-                        className="cs_form_field"
-                        data-allow-international-phone="true"
-                        maxLength={16}
-                        inputMode="tel"
-                        pattern="[+]?[0-9]{7,15}"
-                      />
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Email Address <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        placeholder="Enter your email address"
-                        className="cs_form_field"
-                        required
-                      />
-                    </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">Country</label>
-                      <input
-                        type="text"
-                        name="country"
-                        value={formData.country}
-                        onChange={handleChange}
-                        placeholder="Enter your country"
-                        className="cs_form_field"
-                      />
-                    </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">City</label>
-                      <input
-                        type="text"
-                        name="city"
-                        value={formData.city}
-                        onChange={handleChange}
-                        placeholder="Enter your city"
-                        className="cs_form_field"
-                      />
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">Visa status</label>
-                      <select name="visaStatus" value={formData.visaStatus} onChange={handleChange} className="cs_form_field">
-                        <option value="">Select visa status</option>
-                        <option value="not-applied">Not applied yet</option>
-                        <option value="applied">Applied</option>
-                        <option value="approved">Approved</option>
-                        <option value="have-visa">Already have visa</option>
-                      </select>
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Select Centre <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <select name="center" value={formData.center} onChange={handleChange} className="cs_form_field" required>
-                        <option value="">Select nearest centre</option>
-                        <optgroup label="International Centres">
-                          {INTERNATIONAL_FORM_CENTRES.map((centre) => (
+                  <div>
+                    <h4 style={{ fontSize: '20px', marginBottom: '4px' }}>International Patient Details</h4>
+                    <p style={{ marginBottom: '24px', fontSize: '14px', color: 'var(--body-color)' }}>
+                      Share your details and our international care team will contact you shortly.
+                    </p>
+                    <div className="row cs_gap_y_30">
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Full Name <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="text"
+                          name="name"
+                          value={formData.name}
+                          onChange={handleChange}
+                          placeholder="Enter your full name"
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Phone Number <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="tel"
+                          name="phone"
+                          value={formData.phone}
+                          onChange={handleChange}
+                          placeholder="Phone number with country code"
+                          className="cs_form_field"
+                          data-allow-international-phone="true"
+                          maxLength={16}
+                          inputMode="tel"
+                          pattern="[+]?[0-9]{7,15}"
+                        />
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Email Address <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="email"
+                          name="email"
+                          value={formData.email}
+                          onChange={handleChange}
+                          placeholder="Enter your email address"
+                          className="cs_form_field"
+                          required
+                        />
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">Country</label>
+                        <input
+                          type="text"
+                          name="country"
+                          value={formData.country}
+                          onChange={handleChange}
+                          placeholder="Enter your country"
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">City</label>
+                        <input
+                          type="text"
+                          name="city"
+                          value={formData.city}
+                          onChange={handleChange}
+                          placeholder="Enter your city"
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">Visa status</label>
+                        <select name="visaStatus" value={formData.visaStatus} onChange={handleChange} className="cs_form_field">
+                          <option value="">Select visa status</option>
+                          <option value="not-applied">Not applied yet</option>
+                          <option value="applied">Applied</option>
+                          <option value="approved">Approved</option>
+                          <option value="have-visa">Already have visa</option>
+                        </select>
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Select Centre <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <select name="center" value={formData.center} onChange={handleChange} className="cs_form_field" required>
+                          <option value="">Select nearest centre</option>
+                          <optgroup label="International Centres">
+                            {INTERNATIONAL_FORM_CENTRES.map((centre) => (
                               <option key={centre} value={centre}>
                                 {centre}
                               </option>
                             ))}
-                        </optgroup>
-                      </select>
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Reason for contact / visit <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
-                      </label>
-                      <textarea
-                        rows="4"
-                        name="message"
-                        value={formData.message}
-                        onChange={handleChange}
-                        placeholder="Treatment questions, travel support, or other needs"
-                        className="cs_form_field"
-                        style={{ resize: 'vertical' }}
-                      />
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Attach Medical Report <span style={{ fontSize: '12px', color: '#999' }}>(Optional, PDF only)</span>
-                      </label>
-                      <input
-                        type="file"
-                        name="report"
-                        accept="application/pdf,.pdf"
-                        onChange={handleReportChange}
-                        className="cs_form_field"
-                      />
-                      {selectedReport && !reportError && (
-                        <p style={{ margin: '8px 0 0', fontSize: '13px', color: '#2e7d32' }}>
-                          PDF selected: {selectedReport.name}.
-                        </p>
-                      )}
-                      {reportError && (
-                        <p style={{ margin: '8px 0 0', fontSize: '13px', color: '#c33' }}>
-                          {reportError}
-                        </p>
-                      )}
-                    </div>
-                    <div className="col-md-12">
-                      <div
-                        style={{
-                          padding: '14px 16px',
-                          borderRadius: '8px',
-                          backgroundColor: '#f8f9fa',
-                          border: '1px solid #eceef1',
-                          fontSize: '13px',
-                          color: 'var(--body-color)',
-                        }}
-                      >
-                        By submitting, you allow our care team to contact you via call, WhatsApp or email regarding your request.
+                          </optgroup>
+                        </select>
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Reason for contact / visit <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
+                        </label>
+                        <textarea
+                          rows="4"
+                          name="message"
+                          value={formData.message}
+                          onChange={handleChange}
+                          placeholder="Treatment questions, travel support, or other needs"
+                          className="cs_form_field"
+                          style={{ resize: 'vertical' }}
+                        />
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Attach Medical Report <span style={{ fontSize: '12px', color: '#999' }}>(Optional, PDF only)</span>
+                        </label>
+                        <input
+                          type="file"
+                          name="report"
+                          accept="application/pdf,.pdf"
+                          onChange={handleReportChange}
+                          className="cs_form_field"
+                        />
+                        {selectedReport && !reportError && (
+                          <p style={{ margin: '8px 0 0', fontSize: '13px', color: '#2e7d32' }}>
+                            PDF selected: {selectedReport.name}.
+                          </p>
+                        )}
+                        {reportError && (
+                          <p style={{ margin: '8px 0 0', fontSize: '13px', color: '#c33' }}>
+                            {reportError}
+                          </p>
+                        )}
+                      </div>
+                      <div className="col-md-12">
+                        <div
+                          style={{
+                            padding: '14px 16px',
+                            borderRadius: '8px',
+                            backgroundColor: '#f8f9fa',
+                            border: '1px solid #eceef1',
+                            fontSize: '13px',
+                            color: 'var(--body-color)',
+                          }}
+                        >
+                          By submitting, you allow our care team to contact you via call, WhatsApp or email regarding your request.
+                        </div>
                       </div>
                     </div>
                   </div>
-                </div>
 
-                {formError && (
+                  {formError && (
+                    <div
+                      style={{
+                        marginTop: '20px',
+                        padding: '11px 16px',
+                        backgroundColor: '#fff5f5',
+                        border: '1px solid #fcc',
+                        borderRadius: '8px',
+                        color: '#c33',
+                        fontSize: '14px',
+                      }}
+                    >
+                      {formError}
+                    </div>
+                  )}
+
                   <div
                     style={{
-                      marginTop: '20px',
-                      padding: '11px 16px',
-                      backgroundColor: '#fff5f5',
-                      border: '1px solid #fcc',
-                      borderRadius: '8px',
-                      color: '#c33',
-                      fontSize: '14px',
+                      display: 'flex',
+                      marginTop: '32px',
+                      alignItems: 'center',
                     }}
                   >
-                    {formError}
+                    <button
+                      type="button"
+                      onClick={handleSubmit}
+                      className="cs_btn cs_style_1 cs_color_1"
+                      style={{
+                        flex: 1,
+                        minHeight: '54px',
+                        fontSize: '16px',
+                        fontWeight: '600',
+                        boxShadow: 'none',
+                        outline: 'none',
+                        border: 'none',
+                      }}
+                      disabled={isSubmitting}
+                    >
+                      <span>{isSubmitting ? 'Submitting…' : 'Submit Request'}</span>
+                    </button>
                   </div>
-                )}
-
-                <div
-                  style={{
-                    display: 'flex',
-                    marginTop: '32px',
-                    alignItems: 'center',
-                  }}
-                >
-                  <button
-                    type="button"
-                    onClick={handleSubmit}
-                    className="cs_btn cs_style_1 cs_color_1"
-                    style={{
-                      flex: 1,
-                      minHeight: '54px',
-                      fontSize: '16px',
-                      fontWeight: '600',
-                      boxShadow: 'none',
-                      outline: 'none',
-                      border: 'none',
-                    }}
-                    disabled={isSubmitting}
-                  >
-                    <span>{isSubmitting ? 'Submitting…' : 'Submit Request'}</span>
-                  </button>
-                </div>
                 </div>
                 {isSubmitting && (
                   <div
@@ -447,13 +447,13 @@ const Page = () => {
                   <p style={{ marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '10px' }}>
                     <FaPhoneAlt style={{ color: '#de3554', fontSize: '18px', flexShrink: 0 }} />
                     <a href="tel:+919289311767" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
-                    +91-9289311767
+                      +91-9289311767
                     </a>
                   </p>
                   <p style={{ marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '10px' }}>
                     <FaEnvelope style={{ color: '#de3554', fontSize: '18px', flexShrink: 0 }} />
-                    <a href="mailto:info@seedsofinnocens.com" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
-                      info@seedsofinnocens.com
+                    <a href="mailto:info@seedsofinnocence.com" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
+                      info@seedsofinnocence.com
                     </a>
                   </p>
                   <p style={{ marginBottom: 0, display: 'flex', alignItems: 'center', gap: '10px' }}>

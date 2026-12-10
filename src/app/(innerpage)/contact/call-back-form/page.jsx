@@ -133,173 +133,173 @@ const Page = () => {
                     </p>
                   </div>
 
-                {/* API Error */}
-                {error && (
-                  <div style={{
-                    padding: '12px 16px',
-                    backgroundColor: '#fee',
-                    border: '1px solid #fcc',
-                    borderRadius: '8px',
-                    marginBottom: '24px',
-                    color: '#c33',
-                    fontSize: '14px',
-                  }}>
-                    {error}
-                  </div>
-                )}
-
-                <div>
-                  <h4 style={{ fontSize: '20px', marginBottom: '4px' }}>Call Back Details</h4>
-                  <p style={{ marginBottom: '24px', fontSize: '14px', color: 'var(--body-color)' }}>
-                    Share your details and call preference so our specialist can reach you.
-                  </p>
-                  <div className="row cs_gap_y_30">
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Your Name <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="text"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        placeholder="Enter your full name"
-                        className="cs_form_field"
-                      />
+                  {/* API Error */}
+                  {error && (
+                    <div style={{
+                      padding: '12px 16px',
+                      backgroundColor: '#fee',
+                      border: '1px solid #fcc',
+                      borderRadius: '8px',
+                      marginBottom: '24px',
+                      color: '#c33',
+                      fontSize: '14px',
+                    }}>
+                      {error}
                     </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Phone Number <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        placeholder="Enter your phone number"
-                        className="cs_form_field"
-                        pattern="[6-9][0-9]{9}"
-                      />
-                      {/* {phoneError && (
+                  )}
+
+                  <div>
+                    <h4 style={{ fontSize: '20px', marginBottom: '4px' }}>Call Back Details</h4>
+                    <p style={{ marginBottom: '24px', fontSize: '14px', color: 'var(--body-color)' }}>
+                      Share your details and call preference so our specialist can reach you.
+                    </p>
+                    <div className="row cs_gap_y_30">
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Your Name <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="text"
+                          name="name"
+                          value={formData.name}
+                          onChange={handleChange}
+                          placeholder="Enter your full name"
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Phone Number <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="tel"
+                          name="phone"
+                          value={formData.phone}
+                          onChange={handleChange}
+                          placeholder="Enter your phone number"
+                          className="cs_form_field"
+                          pattern="[6-9][0-9]{9}"
+                        />
+                        {/* {phoneError && (
                         <div style={{ color: '#c33', fontSize: '12px', marginTop: '6px' }}>
                           {phoneError}
                         </div>
                       )} */}
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">Email Address <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span></label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        placeholder="Enter your email (optional)"
-                        className="cs_form_field"
-                      />
-                    </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Preferred Call Time <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <select
-                        name="callTime"
-                        value={formData.callTime}
-                        onChange={handleChange}
-                        className="cs_form_field"
-                      >
-                        <option value="">Select preferred time</option>
-                        <option value="morning">Morning (9 AM – 12 PM)</option>
-                        <option value="afternoon">Afternoon (12 PM – 4 PM)</option>
-                        <option value="evening">Evening (4 PM – 7 PM)</option>
-                        <option value="anytime">Anytime</option>
-                      </select>
-                    </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Preferred Date <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
-                      </label>
-                      <input
-                        type="date"
-                        name="date"
-                        min={today}
-                        value={formData.date}
-                        onChange={handleChange}
-                        className="cs_form_field"
-                      />
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Reason for Call <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
-                      </label>
-                      <select
-                        name="reason"
-                        value={formData.reason}
-                        onChange={handleChange}
-                        className="cs_form_field"
-                      >
-                        <option value="">Select reason</option>
-                        <option value="consultation">General Consultation</option>
-                        <option value="treatment">Treatment Information</option>
-                        <option value="cost">Cost &amp; Package Details</option>
-                        <option value="appointment">Book Appointment</option>
-                        <option value="followup">Follow-up Query</option>
-                        <option value="other">Other</option>
-                      </select>
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Additional Message <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
-                      </label>
-                      <textarea
-                        rows="4"
-                        name="message"
-                        value={formData.message}
-                        onChange={handleChange}
-                        placeholder="Tell us what you'd like to discuss or any specific questions you have"
-                        className="cs_form_field"
-                        style={{ resize: 'vertical' }}
-                      />
-                    </div>
-                    <div className="col-md-12">
-                      <div style={{
-                        padding: '14px 16px',
-                        borderRadius: '8px',
-                        backgroundColor: '#f8f9fa',
-                        border: '1px solid #eceef1',
-                        fontSize: '13px',
-                        color: 'var(--body-color)',
-                      }}>
-                        By submitting this form, you allow our care team to contact you via call, WhatsApp or email regarding your request.
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">Email Address <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span></label>
+                        <input
+                          type="email"
+                          name="email"
+                          value={formData.email}
+                          onChange={handleChange}
+                          placeholder="Enter your email (optional)"
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Preferred Call Time <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <select
+                          name="callTime"
+                          value={formData.callTime}
+                          onChange={handleChange}
+                          className="cs_form_field"
+                        >
+                          <option value="">Select preferred time</option>
+                          <option value="morning">Morning (9 AM – 12 PM)</option>
+                          <option value="afternoon">Afternoon (12 PM – 4 PM)</option>
+                          <option value="evening">Evening (4 PM – 7 PM)</option>
+                          <option value="anytime">Anytime</option>
+                        </select>
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Preferred Date <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
+                        </label>
+                        <input
+                          type="date"
+                          name="date"
+                          min={today}
+                          value={formData.date}
+                          onChange={handleChange}
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Reason for Call <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
+                        </label>
+                        <select
+                          name="reason"
+                          value={formData.reason}
+                          onChange={handleChange}
+                          className="cs_form_field"
+                        >
+                          <option value="">Select reason</option>
+                          <option value="consultation">General Consultation</option>
+                          <option value="treatment">Treatment Information</option>
+                          <option value="cost">Cost &amp; Package Details</option>
+                          <option value="appointment">Book Appointment</option>
+                          <option value="followup">Follow-up Query</option>
+                          <option value="other">Other</option>
+                        </select>
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Additional Message <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
+                        </label>
+                        <textarea
+                          rows="4"
+                          name="message"
+                          value={formData.message}
+                          onChange={handleChange}
+                          placeholder="Tell us what you'd like to discuss or any specific questions you have"
+                          className="cs_form_field"
+                          style={{ resize: 'vertical' }}
+                        />
+                      </div>
+                      <div className="col-md-12">
+                        <div style={{
+                          padding: '14px 16px',
+                          borderRadius: '8px',
+                          backgroundColor: '#f8f9fa',
+                          border: '1px solid #eceef1',
+                          fontSize: '13px',
+                          color: 'var(--body-color)',
+                        }}>
+                          By submitting this form, you allow our care team to contact you via call, WhatsApp or email regarding your request.
+                        </div>
                       </div>
                     </div>
                   </div>
-                </div>
 
-                {formError && (
-                  <div style={{
-                    marginTop: '20px',
-                    padding: '11px 16px',
-                    backgroundColor: '#fff5f5',
-                    border: '1px solid #fcc',
-                    borderRadius: '8px',
-                    color: '#c33',
-                    fontSize: '14px',
-                  }}>
-                    {formError}
+                  {formError && (
+                    <div style={{
+                      marginTop: '20px',
+                      padding: '11px 16px',
+                      backgroundColor: '#fff5f5',
+                      border: '1px solid #fcc',
+                      borderRadius: '8px',
+                      color: '#c33',
+                      fontSize: '14px',
+                    }}>
+                      {formError}
+                    </div>
+                  )}
+
+                  <div style={{ display: 'flex', marginTop: '32px', alignItems: 'center' }}>
+                    <button
+                      type="button"
+                      onClick={handleSubmit}
+                      className="cs_btn cs_style_1 cs_color_1"
+                      style={{ flex: 1, minHeight: '54px', fontSize: '16px', fontWeight: '600', boxShadow: 'none', outline: 'none', border: 'none' }}
+                      disabled={isSubmitting}
+                    >
+                      <span>{isSubmitting ? 'Submitting Your Request...' : 'Request Call Back'}</span>
+                    </button>
                   </div>
-                )}
-
-                <div style={{ display: 'flex', marginTop: '32px', alignItems: 'center' }}>
-                  <button
-                    type="button"
-                    onClick={handleSubmit}
-                    className="cs_btn cs_style_1 cs_color_1"
-                    style={{ flex: 1, minHeight: '54px', fontSize: '16px', fontWeight: '600', boxShadow: 'none', outline: 'none', border: 'none' }}
-                    disabled={isSubmitting}
-                  >
-                    <span>{isSubmitting ? 'Submitting Your Request...' : 'Request Call Back'}</span>
-                  </button>
-                </div>
                 </div>
                 {isSubmitting && (
                   <div style={{
@@ -382,8 +382,8 @@ const Page = () => {
                     </p>
                     <p style={{ marginBottom: 0, display: 'flex', alignItems: 'center', gap: '10px' }}>
                       <FaEnvelope style={{ color: '#de3554', fontSize: '18px', flexShrink: 0 }} />
-                      <a href="mailto:info@seedsofinnocens.com" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
-                        info@seedsofinnocens.com
+                      <a href="mailto:info@seedsofinnocence.com" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
+                        info@seedsofinnocence.com
                       </a>
                     </p>
                   </div>

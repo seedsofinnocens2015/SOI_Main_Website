@@ -312,7 +312,7 @@ const ThankYouInner = () => {
                 }}
               >
                 <div style={{ marginBottom: '28px' }}>
-                 
+
                   <FaCheckCircle
                     style={{
                       fontSize: '80px',
@@ -427,7 +427,7 @@ const ThankYouInner = () => {
                     <p style={{ marginBottom: 0, display: 'flex', alignItems: 'center', gap: '10px' }}>
                       <FaEnvelope style={{ color: '#df3655', fontSize: '18px' }} />
                       <a
-                        href="mailto:info@seedsofinnocens.com"
+                        href="mailto:info@seedsofinnocence.com"
                         style={{
                           color: 'var(--body-color)',
                           textDecoration: 'none',
@@ -435,7 +435,7 @@ const ThankYouInner = () => {
                           fontWeight: '600',
                         }}
                       >
-                        info@seedsofinnocens.com
+                        info@seedsofinnocence.com
                       </a>
                     </p>
                   </div>

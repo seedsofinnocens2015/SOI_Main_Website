@@ -175,7 +175,7 @@ const Header = ({ isTopBar, variant }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [searchIndexData, setSearchIndexData] = useState(null);
   const menu = useMemo(() => ({
-    email: 'info@seedsofinnocens.com',
+    email: 'info@seedsofinnocence.com',
     location: '3, opp. Aurbindo College, MMTC Colony, Malviya Nagar, New Delhi, Delhi 110017',
     logoUrl: '/assets/img/Header Logo.svg',
     logoLink: '/',

@@ -8,7 +8,7 @@ const SOCIAL_COLORS = ['#df3655', '#4cacae', '#fcca1d', '#45536e'];
 
 const Footer = () => {
   const data = {
- 
+
     logo: '/assets/img/Footer Logo.svg',
     contactText:
       'All Days Open <br /> Open Hours:<br />  Mon - Sun: 9.00 am. - 7.00 pm. ',
@@ -65,12 +65,12 @@ const Footer = () => {
           <div className="cs_footer_col">
             <div className="cs_footer_company_info">
               <div className="cs_footer_logo">
-                <Image 
-                  src={getAssetPathClient(data.logo)} 
-                  alt="Seeds of Innocens IVF" 
-                  width={305} 
-                  height={63} 
-                  loading="lazy" 
+                <Image
+                  src={getAssetPathClient(data.logo)}
+                  alt="Seeds of Innocens IVF"
+                  width={305}
+                  height={63}
+                  loading="lazy"
                 />
               </div>
               <div className="cs_footer_contact_info">
@@ -89,7 +89,7 @@ const Footer = () => {
                 </div>
                 <div className="cs_footer_phone">
                   <p className="cs_footer_text"><span className="cs_footer_label">Phone:</span> <a href="tel:+91-9810350512" className="cs_accent_color cs_underline">+91-9810350512</a></p>
-                  <p className="cs_footer_text"><span className="cs_footer_label">Email:</span> <a href="mailto:info@seedsofinnocens.com" className="cs_accent_color cs_underline">info@seedsofinnocens.com</a></p>
+                  <p className="cs_footer_text"><span className="cs_footer_label">Email:</span> <a href="mailto:info@seedsofinnocence.com" className="cs_accent_color cs_underline">info@seedsofinnocence.com</a></p>
                 </div>
               </div>
               <div className="cs_social_btns cs_style_1">

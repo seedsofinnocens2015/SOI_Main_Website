@@ -159,165 +159,165 @@ const Page = () => {
                     marginBottom: '36px',
                   }}>
                     <AccentHeading style={{ marginBottom: '6px' }}>Appointment Booking Form</AccentHeading>
-                    <p style={{ margin: 0, color: 'var(--body-color)', fontSize: '15px',textAlign: 'center' }}>
+                    <p style={{ margin: 0, color: 'var(--body-color)', fontSize: '15px', textAlign: 'center' }}>
                       Fill in your details to schedule a confirmed consultation with our fertility specialists.
                     </p>
                   </div>
 
-                {/* Error */}
-                {error && (
-                  <div style={{
-                    padding: '12px 16px',
-                    backgroundColor: '#fee',
-                    border: '1px solid #fcc',
-                    borderRadius: '8px',
-                    marginBottom: '24px',
-                    color: '#c33',
-                    fontSize: '14px',
-                  }}>
-                    {error}
-                  </div>
-                )}
-
-                <div>
-                  <h4 style={{ fontSize: '20px', marginBottom: '4px' }}>Appointment Details</h4>
-                  <p style={{ marginBottom: '24px', fontSize: '14px', color: 'var(--body-color)' }}>
-                    Share your details and our team will contact you shortly.
-                  </p>
-                  <div className="row cs_gap_y_30">
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Full Name <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="text"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        placeholder="Enter your full name"
-                        className="cs_form_field"
-                      />
+                  {/* Error */}
+                  {error && (
+                    <div style={{
+                      padding: '12px 16px',
+                      backgroundColor: '#fee',
+                      border: '1px solid #fcc',
+                      borderRadius: '8px',
+                      marginBottom: '24px',
+                      color: '#c33',
+                      fontSize: '14px',
+                    }}>
+                      {error}
                     </div>
-                    <div className="col-md-6">
-                      <label className="cs_form_label">
-                        Phone Number <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        placeholder="Enter your phone number"
-                        className="cs_form_field"
-                        pattern="[6-9][0-9]{9}"
-                      />
-                      {/* {phoneError && (
+                  )}
+
+                  <div>
+                    <h4 style={{ fontSize: '20px', marginBottom: '4px' }}>Appointment Details</h4>
+                    <p style={{ marginBottom: '24px', fontSize: '14px', color: 'var(--body-color)' }}>
+                      Share your details and our team will contact you shortly.
+                    </p>
+                    <div className="row cs_gap_y_30">
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Full Name <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="text"
+                          name="name"
+                          value={formData.name}
+                          onChange={handleChange}
+                          placeholder="Enter your full name"
+                          className="cs_form_field"
+                        />
+                      </div>
+                      <div className="col-md-6">
+                        <label className="cs_form_label">
+                          Phone Number <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <input
+                          type="tel"
+                          name="phone"
+                          value={formData.phone}
+                          onChange={handleChange}
+                          placeholder="Enter your phone number"
+                          className="cs_form_field"
+                          pattern="[6-9][0-9]{9}"
+                        />
+                        {/* {phoneError && (
                         <div style={{ color: '#c33', fontSize: '12px', marginTop: '6px' }}>
                           {phoneError}
                         </div>
                       )} */}
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Email Address <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
-                      </label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        placeholder="Enter your email address"
-                        className="cs_form_field"
-                      />
-                    </div>
-                    <div className="col-md-12">
-                      <label className="cs_form_label">
-                        Select Centre <span style={{ color: '#df3655' }}>*</span>
-                      </label>
-                      <select
-                        name="center"
-                        value={formData.center}
-                        onChange={handleChange}
-                        className="cs_form_field"
-                        required
-                      >
-                        <option value="">Select nearest centre</option>
-                        {centresData
-                          .filter((c) => !c.isInternational)
-                          .map((c) => (
-                            <option key={c.slug} value={c.name.split(',')[0].trim()}>{c.name}</option>
-                          ))}
-                      </select>
-                    </div>
-                    <div className="col-md-12">
-                      <label
-                        style={{
-                          display: 'flex',
-                          alignItems: 'center',
-                          gap: '8px',
-                          width: 'fit-content',
-                          cursor: 'pointer',
-                          fontSize: '13px',
-                          lineHeight: '1.3',
-                          fontWeight: '500',
-                          color: '#1f2b3a',
-                        }}
-                      >
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Email Address <span style={{ fontSize: '12px', color: '#999' }}>(Optional)</span>
+                        </label>
                         <input
-                          type="checkbox"
-                          name="captchaAccepted"
-                          checked={formData.captchaAccepted}
+                          type="email"
+                          name="email"
+                          value={formData.email}
                           onChange={handleChange}
-                          required
-                          style={{ width: '14px', height: '14px', accentColor: '#df3655', margin: 0 }}
+                          placeholder="Enter your email address"
+                          className="cs_form_field"
                         />
-                        <span>By clicking &quot;Book Appointment&quot;, you agree to our <Link href="/privacy-policy">Privacy Policy</Link> and <Link href="/terms-and-conditions">T&C</Link> <span style={{ color: '#df3655' }}>*</span></span>
-                      </label>
-                    </div>
-                    <div className="col-md-12">
-                      <div style={{
-                        padding: '14px 16px',
-                        borderRadius: '8px',
-                        backgroundColor: '#f8f9fa',
-                        border: '1px solid #eceef1',
-                        fontSize: '13px',
-                        color: 'var(--body-color)',
-                      }}>
-                        By submitting this form, you allow our care team to contact you via call, WhatsApp or email regarding your appointment.
+                      </div>
+                      <div className="col-md-12">
+                        <label className="cs_form_label">
+                          Select Centre <span style={{ color: '#df3655' }}>*</span>
+                        </label>
+                        <select
+                          name="center"
+                          value={formData.center}
+                          onChange={handleChange}
+                          className="cs_form_field"
+                          required
+                        >
+                          <option value="">Select nearest centre</option>
+                          {centresData
+                            .filter((c) => !c.isInternational)
+                            .map((c) => (
+                              <option key={c.slug} value={c.name.split(',')[0].trim()}>{c.name}</option>
+                            ))}
+                        </select>
+                      </div>
+                      <div className="col-md-12">
+                        <label
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            gap: '8px',
+                            width: 'fit-content',
+                            cursor: 'pointer',
+                            fontSize: '13px',
+                            lineHeight: '1.3',
+                            fontWeight: '500',
+                            color: '#1f2b3a',
+                          }}
+                        >
+                          <input
+                            type="checkbox"
+                            name="captchaAccepted"
+                            checked={formData.captchaAccepted}
+                            onChange={handleChange}
+                            required
+                            style={{ width: '14px', height: '14px', accentColor: '#df3655', margin: 0 }}
+                          />
+                          <span>By clicking &quot;Book Appointment&quot;, you agree to our <Link href="/privacy-policy">Privacy Policy</Link> and <Link href="/terms-and-conditions">T&C</Link> <span style={{ color: '#df3655' }}>*</span></span>
+                        </label>
+                      </div>
+                      <div className="col-md-12">
+                        <div style={{
+                          padding: '14px 16px',
+                          borderRadius: '8px',
+                          backgroundColor: '#f8f9fa',
+                          border: '1px solid #eceef1',
+                          fontSize: '13px',
+                          color: 'var(--body-color)',
+                        }}>
+                          By submitting this form, you allow our care team to contact you via call, WhatsApp or email regarding your appointment.
+                        </div>
                       </div>
                     </div>
                   </div>
-                </div>
 
-                {formError && (
+                  {formError && (
+                    <div style={{
+                      marginTop: '20px',
+                      padding: '11px 16px',
+                      backgroundColor: '#fff5f5',
+                      border: '1px solid #fcc',
+                      borderRadius: '8px',
+                      color: '#c33',
+                      fontSize: '14px',
+                    }}>
+                      {formError}
+                    </div>
+                  )}
+
                   <div style={{
-                    marginTop: '20px',
-                    padding: '11px 16px',
-                    backgroundColor: '#fff5f5',
-                    border: '1px solid #fcc',
-                    borderRadius: '8px',
-                    color: '#c33',
-                    fontSize: '14px',
+                    display: 'flex',
+                    marginTop: '32px',
+                    alignItems: 'center',
                   }}>
-                    {formError}
+                    <button
+                      type="button"
+                      onClick={handleSubmit}
+                      className="cs_btn cs_style_1 cs_color_1"
+                      style={{ flex: 1, minHeight: '54px', fontSize: '16px', fontWeight: '600', boxShadow: 'none', outline: 'none', border: 'none' }}
+                      disabled={isSubmitting}
+                    >
+                      <span>{isSubmitting ? 'Booking Your Appointment...' : 'Confirm My Appointment'}</span>
+                    </button>
                   </div>
-                )}
-
-                <div style={{
-                  display: 'flex',
-                  marginTop: '32px',
-                  alignItems: 'center',
-                }}>
-                  <button
-                    type="button"
-                    onClick={handleSubmit}
-                    className="cs_btn cs_style_1 cs_color_1"
-                    style={{ flex: 1, minHeight: '54px', fontSize: '16px', fontWeight: '600', boxShadow: 'none', outline: 'none', border: 'none' }}
-                    disabled={isSubmitting}
-                  >
-                    <span>{isSubmitting ? 'Booking Your Appointment...' : 'Confirm My Appointment'}</span>
-                  </button>
-                </div>
                 </div>
                 {isSubmitting && (
                   <div style={{
@@ -370,7 +370,7 @@ const Page = () => {
                   backgroundColor: '#fff',
                 }}>
                   <AccentHeading level={3} className="cs_widget_title" style={{ marginBottom: '20px' }}>Quick Contact</AccentHeading>
-                  
+
                   <div>
                     <p style={{ marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '10px' }}>
                       <FaPhoneAlt style={{ color: '#de3554', fontSize: '18px', flexShrink: 0 }} />
@@ -380,8 +380,8 @@ const Page = () => {
                     </p>
                     <p style={{ marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '10px' }}>
                       <FaEnvelope style={{ color: '#de3554', fontSize: '18px', flexShrink: 0 }} />
-                      <a href="mailto:info@seedsofinnocens.com" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
-                        info@seedsofinnocens.com
+                      <a href="mailto:info@seedsofinnocence.com" style={{ color: 'var(--body-color)', textDecoration: 'none' }}>
+                        info@seedsofinnocence.com
                       </a>
                     </p>
                     <p style={{ marginBottom: 0, display: 'flex', alignItems: 'center', gap: '10px' }}>

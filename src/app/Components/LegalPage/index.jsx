@@ -129,7 +129,7 @@ export default function LegalPage({
                     support team can help.
                   </p>
                   <a href="tel:+91-9810350512">+91-9810350512</a>
-                  <a href="mailto:info@seedsofinnocens.com">info@seedsofinnocens.com</a>
+                  <a href="mailto:info@seedsofinnocence.com">info@seedsofinnocence.com</a>
                 </div>
               </aside>
             </div>

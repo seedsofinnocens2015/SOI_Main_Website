@@ -274,28 +274,28 @@ export default function DrGauriAgarwalPage() {
 
       <section className={helpingStyles.helpingSection} aria-labelledby="helping-title">
         <div className={helpingStyles.helpingCopy}>
-            <p className={helpingStyles.helpingEyebrow}>
-              <span aria-hidden="true">✣</span>
-              WHO I HELP
-            </p>
-            <h2 id="helping-title">I specialize in helping...</h2>
+          <p className={helpingStyles.helpingEyebrow}>
+            <span aria-hidden="true">✣</span>
+            WHO I HELP
+          </p>
+          <h2 id="helping-title">I specialize in helping...</h2>
 
-            <ul className={helpingStyles.helpingList}>
-              {[
-                "Couples who have gone through failed IVF cycles;",
-                "Women with low AMH and reduced ovarian reserve;",
-                "Couples navigating difficult fertility journeys with advanced genetic testing;",
-                "Patients seeking personalised IVF, ICSI, or donor programme guidance;",
-                "Women with recurrent pregnancy loss or repeated implantation failure;",
-                "Couples who need compassionate clarity before choosing their next fertility step.",
-              ].map((item) => (
-                <li key={item}>
-                  <span aria-hidden="true">✓</span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ul className={helpingStyles.helpingList}>
+            {[
+              "Couples who have gone through failed IVF cycles;",
+              "Women with low AMH and reduced ovarian reserve;",
+              "Couples navigating difficult fertility journeys with advanced genetic testing;",
+              "Patients seeking personalised IVF, ICSI, or donor programme guidance;",
+              "Women with recurrent pregnancy loss or repeated implantation failure;",
+              "Couples who need compassionate clarity before choosing their next fertility step.",
+            ].map((item) => (
+              <li key={item}>
+                <span aria-hidden="true">✓</span>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
 
         <div className={helpingStyles.helpingVisuals} aria-hidden="true">
           <div className={`${helpingStyles.helpingImage} ${helpingStyles.helpingImageOne}`}>
@@ -307,7 +307,7 @@ export default function DrGauriAgarwalPage() {
         </div>
       </section>
 
-      <section className={bookingStyles.bookingSection}  aria-labelledby="booking-title">
+      <section className={bookingStyles.bookingSection} aria-labelledby="booking-title">
         <div className={bookingStyles.bookingHeader}>
           <h2 id="booking-title">Simple Booking Process</h2>
           <p>
@@ -452,7 +452,7 @@ export default function DrGauriAgarwalPage() {
                 </h3>
                 <p className={blogStyles.blogExcerpt}>{post.excerpt}</p>
                 <Link className={blogStyles.blogReadMore} href={postLink}>
-                Read More
+                  Read More
                   <span aria-hidden="true">→</span>
                 </Link>
               </article>
@@ -471,7 +471,7 @@ export default function DrGauriAgarwalPage() {
           Achievements and Awards
         </p>
         <h2>
-        Award-Winning Fertility Pioneer
+          Award-Winning Fertility Pioneer
         </h2>
 
         <div className={awardsStyles.awardsGrid}>
@@ -483,19 +483,19 @@ export default function DrGauriAgarwalPage() {
             { src: "/gauri-agarwal/award5.png", alt: "Award logo 5" },
             { src: "/gauri-agarwal/award6.png", alt: "Award logo 6" },
           ].map((award) => (
-              <ScrollReveal
-                className={awardsStyles.awardLogo}
-                direction="up"
-                key={award.alt}
-              >
-                <Image
-                  src={award.src}
-                  alt={award.alt}
-                  width={150}
-                  height={70}
-                />
-              </ScrollReveal>
-            ))}
+            <ScrollReveal
+              className={awardsStyles.awardLogo}
+              direction="up"
+              key={award.alt}
+            >
+              <Image
+                src={award.src}
+                alt={award.alt}
+                width={150}
+                height={70}
+              />
+            </ScrollReveal>
+          ))}
         </div>
       </section>
 
@@ -529,8 +529,8 @@ export default function DrGauriAgarwalPage() {
             <a className={footerStyles.phone} href="tel:+919810350512">
               +91 98103 50512
             </a>
-            <a className={footerStyles.email} href="mailto:info@seedsofinnocens.com">
-              info@seedsofinnocens.com
+            <a className={footerStyles.email} href="mailto:info@seedsofinnocence.com">
+              info@seedsofinnocence.com
             </a>
 
             <h2 className={footerStyles.followTitle}>Follow Us</h2>
