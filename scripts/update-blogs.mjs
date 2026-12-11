@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-denmark",
-    title: "ICSI Cost in Denmark: Treatment Price, Procedure, Factors and What to Expect",
-    excerpt: "Planning fertility treatment can bring many questions, especially when it comes to understanding the expenses involved. If your doctor has suggested ICSI, one of your first concerns might be the ICSI cost in Delhi",
+    id: "icsi-cost-in-lucknow",
+    title: "ICSI Cost in Lucknow: How Much Does ICSI Treatment Cost?",
+    excerpt: "Making plans for fertility treatment often involves many queries, such as knowing more about the cost of the process. If your fertility doctor has advised Intracytoplasmic Sperm Injection (ICSI) to help you conceive, you might be curious to learn about the cost of the process and the things included in the treatment package.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-denmark.png",
-    date: "December 08, 2026",
-    author: "Dr. Aditi Bhatnagar",
+    image: "/assets/img/Blogs/icsi-cost-in-lucknow.png",
+    date: "December 10, 2026",
+    author: "Dr. Disha Datta",
     category: "IVF Process",            
-    readTime: "13 min read",
-    slug: "icsi-cost-in-denmark"
+    readTime: "12 min read",
+    slug: "icsi-cost-in-lucknow"
   }
 ];
 
