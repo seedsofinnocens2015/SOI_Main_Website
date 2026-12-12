@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-lucknow",
-    title: "ICSI Cost in Lucknow: How Much Does ICSI Treatment Cost?",
-    excerpt: "Making plans for fertility treatment often involves many queries, such as knowing more about the cost of the process. If your fertility doctor has advised Intracytoplasmic Sperm Injection (ICSI) to help you conceive, you might be curious to learn about the cost of the process and the things included in the treatment package.",
+    id: "icsi-cost-in-faridabad",
+    title: "ICSI Cost in Faridabad: ICSI Procedure Cost & Factors to Consider",
+    excerpt: "Infertility can add to difficulties in achieving the dream of having children for many couples. With advances in the field of reproductive health medicine, there are now several treatment methods available, such as In Vitro Fertilisation (IVF) and Intracytoplasmic Sperm Injection (ICSI), to explore different ways to become parents.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-lucknow.png",
-    date: "December 10, 2026",
-    author: "Dr. Disha Datta",
+    image: "/assets/img/Blogs/icsi-cost-in-faridabad.png",
+    date: "December 12, 2026",
+    author: "Dr. Beena Upadhyay",
     category: "IVF Process",            
-    readTime: "12 min read",
-    slug: "icsi-cost-in-lucknow"
+    readTime: "11 min read",
+    slug: "icsi-cost-in-faridabad"
   }
 ];
 
