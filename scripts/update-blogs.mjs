@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-faridabad",
-    title: "ICSI Cost in Faridabad: ICSI Procedure Cost & Factors to Consider",
-    excerpt: "Infertility can add to difficulties in achieving the dream of having children for many couples. With advances in the field of reproductive health medicine, there are now several treatment methods available, such as In Vitro Fertilisation (IVF) and Intracytoplasmic Sperm Injection (ICSI), to explore different ways to become parents.",
+    id: "icsi-cost-in-ghaziabad",
+    title: "ICSI Cost in Ghaziabad: Complete Guide to ICSI Treatment Pricing",
+    excerpt: "Having children is indeed a very big step in life, but infertility makes it difficult for many people to achieve this goal. However, owing to the development in reproductive medicine, there are now more options like In Vitro Fertilisation (IVF) and Intracytoplasmic Sperm Injection (ICSI) available to couples facing fertility issues.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-faridabad.png",
-    date: "December 12, 2026",
-    author: "Dr. Beena Upadhyay",
+    image: "/assets/img/Blogs/icsi-cost-in-ghaziabad.png",
+    date: "December 13, 2026",
+    author: "Dr. Gauri Agarwal",
     category: "IVF Process",            
-    readTime: "11 min read",
-    slug: "icsi-cost-in-faridabad"
+    readTime: "10 min read",
+    slug: "icsi-cost-in-ghaziabad"
   }
 ];
 
