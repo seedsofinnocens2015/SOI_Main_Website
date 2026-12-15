@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-ghaziabad",
-    title: "ICSI Cost in Ghaziabad: Complete Guide to ICSI Treatment Pricing",
-    excerpt: "Having children is indeed a very big step in life, but infertility makes it difficult for many people to achieve this goal. However, owing to the development in reproductive medicine, there are now more options like In Vitro Fertilisation (IVF) and Intracytoplasmic Sperm Injection (ICSI) available to couples facing fertility issues.",
+    id: "icsi-cost-in-jammu",
+    title: "ICSI Cost in Jammu: Treatment Charges, Expenses & Complete Cost Guide",
+    excerpt: "For the couples experiencing difficulties while conceiving naturally, fertility treatments like In Vitro Fertilization (IVF) and Intracytoplasmic Sperm Injection (ICSI) offer additional options for achieving parenthood.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-ghaziabad.png",
-    date: "December 13, 2026",
-    author: "Dr. Gauri Agarwal",
+    image: "/assets/img/Blogs/icsi-cost-in-jammu.png",
+    date: "December 14, 2026",
+    author: "Dr Sunita Jamwal",
     category: "IVF Process",            
     readTime: "10 min read",
-    slug: "icsi-cost-in-ghaziabad"
+    slug: "icsi-cost-in-jammu"
   }
 ];
 
