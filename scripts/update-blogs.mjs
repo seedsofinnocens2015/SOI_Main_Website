@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-jammu",
-    title: "ICSI Cost in Jammu: Treatment Charges, Expenses & Complete Cost Guide",
-    excerpt: "For the couples experiencing difficulties while conceiving naturally, fertility treatments like In Vitro Fertilization (IVF) and Intracytoplasmic Sperm Injection (ICSI) offer additional options for achieving parenthood.",
+    id: "ivf-treatment-in-guwahati",
+    title: "IVF Treatment in Guwahati: Cost, Success Rate, Procedure & What to Expect",
+    excerpt: "Raising a family is a wonderful dream, yet infertility may cause many physical and emotional difficulties on your path to becoming parents. Couples who find it hard to conceive naturally will be able to learn more about assisted reproduction techniques with the help of fertility specialists through IVF treatment in Guwahati.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-jammu.png",
-    date: "December 14, 2026",
-    author: "Dr Sunita Jamwal",
+    image: "/assets/img/Blogs/ivf-treatment-in-guwahati.png",
+    date: "December 15, 2026",
+    author: "Dr. Julie Chhawchharia",
     category: "IVF Process",            
-    readTime: "10 min read",
-    slug: "icsi-cost-in-jammu"
+    readTime: "12 min read",
+    slug: "ivf-treatment-in-guwahati"
   }
 ];
 
