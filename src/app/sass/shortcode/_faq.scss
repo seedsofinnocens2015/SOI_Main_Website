@@ -3,14 +3,14 @@
 ----------------------------------------------------------------*/
 .cs_faq_section {
   position: relative;
-  padding: 60px 0;
+  padding: 60px 0 24px;
   
   @media (max-width: 767px) {
-    padding: 40px 0;
+    padding: 40px 0 16px;
   }
   
   @media (max-width: 575px) {
-    padding: 30px 0;
+    padding: 30px 0 12px;
   }
   
   // Background decorative elements (leaf pattern)

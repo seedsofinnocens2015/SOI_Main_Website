@@ -865,8 +865,8 @@ const page = () => {
       <Section
         topSpaceLg="60"
         topSpaceMd="70"
-        bottomSpaceLg="40"
-        bottomSpaceMd="50"
+        bottomSpaceLg="0"
+        bottomSpaceMd="0"
         className="cs_faq_area"
       >
         <FAQSection data={faqData} />

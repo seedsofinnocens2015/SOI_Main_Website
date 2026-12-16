@@ -351,3 +351,51 @@
   font-size: 12px;
   flex-shrink: 0;
 }
+
+/* Homepage SEO Dropdowns (IVF Cost / Centres / Doctors) */
+.cs_cost_box_container {
+  background-color: #FCE8DD;
+  padding: 12px 20px;
+  border-radius: 0 0 8px 8px;
+
+  @media (max-width: 767px) {
+    padding: 10px 16px;
+  }
+}
+
+.cs_cost_links_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 4px;
+  font-size: 15px;
+  line-height: 1.9;
+  word-break: break-word;
+}
+
+.cs_cost_link_item {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+}
+
+.cs_cost_city_link {
+  color: var(--body-color, #1a1a1a);
+  font-weight: 500;
+  display: inline-block;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+
+  &:hover {
+    color: #df3655;
+    text-decoration: underline;
+  }
+}
+
+.cs_cost_separator {
+  margin: 0 10px;
+  color: rgba(0, 0, 0, 0.25);
+  font-weight: 300;
+  user-select: none;
+  flex-shrink: 0;
+}

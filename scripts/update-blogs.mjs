@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "ivf-treatment-in-guwahati",
-    title: "IVF Treatment in Guwahati: Cost, Success Rate, Procedure & What to Expect",
-    excerpt: "Raising a family is a wonderful dream, yet infertility may cause many physical and emotional difficulties on your path to becoming parents. Couples who find it hard to conceive naturally will be able to learn more about assisted reproduction techniques with the help of fertility specialists through IVF treatment in Guwahati.",
+    id: "icsi-cost-in-kanpur",
+    title: "ICSI Cost in Kanpur: Treatment Price, Procedure, Benefits and Factors to Consider",
+    excerpt: "For couples having problems conceiving, IVF and ICSI (Intracytoplasmic Sperm Injection) give another option to have children. With advances in Reproductive Medicine, ICSI has become an important way of fertilising eggs, especially for couples with male factor problems.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/ivf-treatment-in-guwahati.png",
-    date: "December 15, 2026",
-    author: "Dr. Julie Chhawchharia",
+    image: "/assets/img/Blogs/icsi-cost-in-kanpur.png",
+    date: "December 16, 2026",
+    author: "Dr Ayushi Agarwal",
     category: "IVF Process",            
-    readTime: "12 min read",
-    slug: "ivf-treatment-in-guwahati"
+    readTime: "11 min read",
+    slug: "icsi-cost-in-kanpur"
   }
 ];
 
