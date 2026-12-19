@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-kanpur",
-    title: "ICSI Cost in Kanpur: Treatment Price, Procedure, Benefits and Factors to Consider",
-    excerpt: "For couples having problems conceiving, IVF and ICSI (Intracytoplasmic Sperm Injection) give another option to have children. With advances in Reproductive Medicine, ICSI has become an important way of fertilising eggs, especially for couples with male factor problems.",
+    id: "icsi-cost-in-kochi",
+    title: "ICSI Cost in Kochi: A Complete Guide to Expenses, Procedure & Success Rates",
+    excerpt: "Infertile couples seeking help with conception have some other options to look into such as ICSI and IVF techniques. ICSI, being one of the popular fertilization techniques in the modern world has opened doors for many infertile couples dealing with male infertility.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-kanpur.png",
-    date: "December 16, 2026",
-    author: "Dr Ayushi Agarwal",
+    image: "/assets/img/Blogs/icsi-cost-in-kochi.png",
+    date: "December 17, 2026",
+    author: "Dr. Sonia Raju",
     category: "IVF Process",            
-    readTime: "11 min read",
-    slug: "icsi-cost-in-kanpur"
+    readTime: "12 min read",
+    slug: "icsi-cost-in-kochi"
   }
 ];
 
