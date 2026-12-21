@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-kochi",
-    title: "ICSI Cost in Kochi: A Complete Guide to Expenses, Procedure & Success Rates",
-    excerpt: "Infertile couples seeking help with conception have some other options to look into such as ICSI and IVF techniques. ICSI, being one of the popular fertilization techniques in the modern world has opened doors for many infertile couples dealing with male infertility.",
+    id: "icsi-cost-in-agra",
+    title: "ICSI Cost in Agra: Treatment Expenses, Procedure and Factors That Affect Pricing",
+    excerpt: "There might be many things that you think about while planning for infertility treatment, and one of those is the price associated with the infertility treatment. If you have been prescribed intracytoplasmic sperm injection treatment by your health practitioner, then the first thing that you might be thinking about is the cost of the process, its treatment plan, and other related expenses.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-kochi.png",
-    date: "December 17, 2026",
-    author: "Dr. Sonia Raju",
+    image: "/assets/img/Blogs/icsi-cost-in-agra.png",
+    date: "December 19, 2026",
+    author: "Dr. Aiman Akram",
     category: "IVF Process",            
-    readTime: "12 min read",
-    slug: "icsi-cost-in-kochi"
+    readTime: "13 min read",
+    slug: "icsi-cost-in-agra"
   }
 ];
 
