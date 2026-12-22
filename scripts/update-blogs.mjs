@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-agra",
-    title: "ICSI Cost in Agra: Treatment Expenses, Procedure and Factors That Affect Pricing",
-    excerpt: "There might be many things that you think about while planning for infertility treatment, and one of those is the price associated with the infertility treatment. If you have been prescribed intracytoplasmic sperm injection treatment by your health practitioner, then the first thing that you might be thinking about is the cost of the process, its treatment plan, and other related expenses.",
+    id: "icsi-cost-in-guwahati",
+    title: "ICSI Cost in Guwahati: Complete Guide to Pricing, Procedure & Benefits",
+    excerpt: "With couples struggling with natural conception, fertility treatments like In Vitro Fertilisation (IVF) and Intracytoplasmic Sperm Injection (ICSI) have emerged as more options to help them conceive. Thanks to modern advancements in reproductive medicine, ICSI has become a key fertilization technique for couples suffering from male-factor infertility.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-agra.png",
-    date: "December 19, 2026",
-    author: "Dr. Aiman Akram",
+    image: "/assets/img/Blogs/icsi-cost-in-guwahati.png",
+    date: "December 21, 2026",
+    author: "Dr. Julie Chhawchharia",
     category: "IVF Process",            
-    readTime: "13 min read",
-    slug: "icsi-cost-in-agra"
+    readTime: "11 min read",
+    slug: "icsi-cost-in-guwahati"
   }
 ];
 
