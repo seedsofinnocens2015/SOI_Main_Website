@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-ranchi",
-    title: "ICSI Cost in Ranchi: Factors Affecting Treatment Expenses & Success Rates",
-    excerpt: "Fertility treatments always have queries regarding the treatment, medical requirements, and costs involved in it. When you have been advised to go for Intracytoplasmic Sperm Injection (ICSI) by your fertility specialist, then getting information about the treatment and its cost will make you prepared for the next step.",
+    id: "icsi-cost-in-haldwani",
+    title: "ICSI Cost in Haldwani: Treatment Expenses, Process & Success Rate Explained",
+    excerpt: "While planning for fertility treatment there are some key decisions to make – one of which is about the costs involved. If your fertility specialist has suggested Intracytoplasmic Sperm Injection (ICSI) then knowing the ICSI cost in Haldwani will enable you to be prepared and have an understanding of what the procedure entails.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-ranchi.png",
-    date: "December 22, 2026",
-    author: "Dr. Kriti Prasad",
+    image: "/assets/img/Blogs/icsi-cost-in-haldwani.png",
+    date: "December 23, 2026",
+    author: "Dr. Pallavi Shrivastava",
     category: "IVF Process",            
-    readTime: "9 min read",
-    slug: "icsi-cost-in-ranchi"
+    readTime: "11 min read",
+    slug: "icsi-cost-in-haldwani"
   }
 ];
 
