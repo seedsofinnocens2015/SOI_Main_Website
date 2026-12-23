@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-guwahati",
-    title: "ICSI Cost in Guwahati: Complete Guide to Pricing, Procedure & Benefits",
-    excerpt: "With couples struggling with natural conception, fertility treatments like In Vitro Fertilisation (IVF) and Intracytoplasmic Sperm Injection (ICSI) have emerged as more options to help them conceive. Thanks to modern advancements in reproductive medicine, ICSI has become a key fertilization technique for couples suffering from male-factor infertility.",
+    id: "icsi-cost-in-ranchi",
+    title: "ICSI Cost in Ranchi: Factors Affecting Treatment Expenses & Success Rates",
+    excerpt: "Fertility treatments always have queries regarding the treatment, medical requirements, and costs involved in it. When you have been advised to go for Intracytoplasmic Sperm Injection (ICSI) by your fertility specialist, then getting information about the treatment and its cost will make you prepared for the next step.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-guwahati.png",
-    date: "December 21, 2026",
-    author: "Dr. Julie Chhawchharia",
+    image: "/assets/img/Blogs/icsi-cost-in-ranchi.png",
+    date: "December 22, 2026",
+    author: "Dr. Kriti Prasad",
     category: "IVF Process",            
-    readTime: "11 min read",
-    slug: "icsi-cost-in-guwahati"
+    readTime: "9 min read",
+    slug: "icsi-cost-in-ranchi"
   }
 ];
 
