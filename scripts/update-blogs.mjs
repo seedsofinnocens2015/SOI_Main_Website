@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-haldwani",
-    title: "ICSI Cost in Haldwani: Treatment Expenses, Process & Success Rate Explained",
+    id: "icsi-cost-in-kasaragod",
+    title: "ICSI Cost in Kasaragod: Everything You Need to Know About Treatment Expenses",
     excerpt: "While planning for fertility treatment there are some key decisions to make – one of which is about the costs involved. If your fertility specialist has suggested Intracytoplasmic Sperm Injection (ICSI) then knowing the ICSI cost in Haldwani will enable you to be prepared and have an understanding of what the procedure entails.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-haldwani.png",
-    date: "December 23, 2026",
-    author: "Dr. Pallavi Shrivastava",
+    image: "/assets/img/Blogs/icsi-cost-in-kasaragod.png",
+    date: "December 24, 2026",
+    author: "Dr. Vinod Kumar B",
     category: "IVF Process",            
-    readTime: "11 min read",
-    slug: "icsi-cost-in-haldwani"
+    readTime: "10 min read",
+    slug: "icsi-cost-in-kasaragod"
   }
 ];
 
