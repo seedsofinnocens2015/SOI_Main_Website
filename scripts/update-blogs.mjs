@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-kasaragod",
-    title: "ICSI Cost in Kasaragod: Everything You Need to Know About Treatment Expenses",
-    excerpt: "While planning for fertility treatment there are some key decisions to make – one of which is about the costs involved. If your fertility specialist has suggested Intracytoplasmic Sperm Injection (ICSI) then knowing the ICSI cost in Haldwani will enable you to be prepared and have an understanding of what the procedure entails.",
+    id: "icsi-cost-in-meerut",
+    title: "ICSI Cost in Meerut: Procedure, Factors Affecting Expenses and What Couples Should Know",
+    excerpt: "Planning fertility treatment can raise quite a few questions, particularly when you’re trying to understand the medical steps and the costs involved. If you and your partner have been advised to consider ICSI, learning how the procedure works, who may benefit from it, and what can affect its price can help you make a more informed choice.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-kasaragod.png",
-    date: "December 24, 2026",
-    author: "Dr. Vinod Kumar B",
+    image: "/assets/img/Blogs/icsi-cost-in-meerut.png",
+    date: "December 25, 2026",
+    author: "Dr. Varkha Chandra",
     category: "IVF Process",            
-    readTime: "10 min read",
-    slug: "icsi-cost-in-kasaragod"
+    readTime: "11 min read",
+    slug: "icsi-cost-in-meerut"
   }
 ];
 
