@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-meerut",
-    title: "ICSI Cost in Meerut: Procedure, Factors Affecting Expenses and What Couples Should Know",
-    excerpt: "Planning fertility treatment can raise quite a few questions, particularly when you’re trying to understand the medical steps and the costs involved. If you and your partner have been advised to consider ICSI, learning how the procedure works, who may benefit from it, and what can affect its price can help you make a more informed choice.",
+    id: "icsi-cost-in-patna",
+    title: "ICSI Cost in Patna: Treatment Expenses, Procedure, Factors and What to Expect",
+    excerpt: "Starting fertility treatments brings up many questions. Especially when it comes to the medical aspect and the costs involved. For couples who are looking at assisted reproductive techniques like ICSI (Intracytoplasmic sperm injection), there are some issues around fertilisation which ICSI can help with.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-meerut.png",
-    date: "December 25, 2026",
-    author: "Dr. Varkha Chandra",
+    image: "/assets/img/Blogs/icsi-cost-in-patna.png",
+    date: "December 26, 2026",
+    author: "Dr. Debilina Roy",
     category: "IVF Process",            
-    readTime: "11 min read",
-    slug: "icsi-cost-in-meerut"
+    readTime: "13 min read",
+    slug: "icsi-cost-in-patna"
   }
 ];
 
