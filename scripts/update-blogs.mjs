@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "icsi-cost-in-patna",
-    title: "ICSI Cost in Patna: Treatment Expenses, Procedure, Factors and What to Expect",
-    excerpt: "Starting fertility treatments brings up many questions. Especially when it comes to the medical aspect and the costs involved. For couples who are looking at assisted reproductive techniques like ICSI (Intracytoplasmic sperm injection), there are some issues around fertilisation which ICSI can help with.",
+    id: "usg-scan-what-does-it-mean",
+    title: "USG Scan: What Does It Mean, and When Do You Need One?",
+    excerpt: "USG is a term which is commonly used in medical terms, especially in Gynecology, pregnancy, and Fertility treatments. This enables Doctors to see into the body and check the health of internal organs and to see how the baby is developing in the womb.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/icsi-cost-in-patna.png",
-    date: "December 26, 2026",
-    author: "Dr. Debilina Roy",
+    image: "/assets/img/Blogs/usg-scan-what-does-it-mean.png",
+    date: "December 28, 2026",
+    author: "Dr. Nivedita Nehal",
     category: "IVF Process",            
-    readTime: "13 min read",
-    slug: "icsi-cost-in-patna"
+    readTime: "11 min read",
+    slug: "usg-scan-what-does-it-mean"
   }
 ];
 
