@@ -8,6 +8,7 @@ const stateContentConfig = centresAllData.stateContent;
 const centerContentConfig = centresAllData.centerContent;
 const stateServicesWithIcons = centerContentConfig.default.servicesWithIcons || [];
 import doctorsData from '@/app/data/doctors-data.json';
+import { getVisibleDoctors } from '@/app/utils/doctorProfilePath';
 import { notFound } from 'next/navigation';
 import { getAssetPath } from '@/app/utils/assetPath';
 import { getSeoMetadata } from '@/app/utils/seoMetadata';
@@ -264,8 +265,10 @@ const DynamicPage = async ({ params }) => {
             image: rawAboutUs.image,
             paragraphs: (rawAboutUs.paragraphs || []).map(replaceCityName),
         } : undefined;
-        const centerDoctorSlugs = new Set((center.doctors || []).map((doctor) => doctor.slug));
-        const doctorSlugMap = doctorsData.reduce((acc, doctor) => {
+        const centerDoctorSlugs = new Set(
+            (center.doctors || []).filter((doctor) => !doctor?.hidden).map((doctor) => doctor.slug)
+        );
+        const doctorSlugMap = getVisibleDoctors(doctorsData).reduce((acc, doctor) => {
             if (centerDoctorSlugs.has(doctor.slug)) {
                 acc[doctor.slug] = doctor.newSlug || `${doctor.slug}-ivf-specialist`;
             }

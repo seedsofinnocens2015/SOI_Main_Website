@@ -4,7 +4,7 @@ import Section from '@/app/Components/Section';
 import AccentHeading from '@/app/Components/AccentHeading';
 import React from 'react';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { getDoctorProfilePath, getVisibleDoctors } from '@/app/utils/doctorProfilePath';
 import { getSeoMetadata } from '@/app/utils/seoMetadata';
 
 
@@ -37,7 +37,7 @@ const page = () => {
   };
 
   // Map doctors from JSON to AppointmentSection format
-  const doctorsDataFormatted = doctorsData.map((doctor) => ({
+  const doctorsDataFormatted = getVisibleDoctors(doctorsData).map((doctor) => ({
     name: doctor.name,
     specialty: doctor.subtitle,
     imageUrl: doctor.image,

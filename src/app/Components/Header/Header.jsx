@@ -14,7 +14,7 @@ import { FaAnglesRight } from 'react-icons/fa6';
 import { HiMiniMagnifyingGlass } from 'react-icons/hi2';
 import { getAssetPathClient } from '@/app/utils/assetPath';
 import centresData from '@/app/data/centres-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { getDoctorProfilePath, getVisibleDoctors } from '@/app/utils/doctorProfilePath';
 import { getServicePath } from '@/app/utils/serviceRoutes.mjs';
 
 const FloatingButton = dynamic(() => import('@/app/Components/FloatingButton'), {
@@ -631,7 +631,7 @@ const Header = ({ isTopBar, variant }) => {
     if (!searchIndexData) return [];
 
     const navItems = flattenNavSearchEntries(menu.navItems);
-    const doctorItems = (Array.isArray(searchIndexData.doctors) ? searchIndexData.doctors : []).map((doctor) => ({
+    const doctorItems = getVisibleDoctors(searchIndexData.doctors).map((doctor) => ({
       label: doctor.name,
       href: getDoctorProfilePath(doctor),
       type: 'Doctor',

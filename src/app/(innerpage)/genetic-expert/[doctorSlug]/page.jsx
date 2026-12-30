@@ -3,9 +3,10 @@ import Section from '@/app/Components/Section';
 import DoctorDetailsSection from '@/app/Components/DoctorDetailsSection';
 import { notFound } from 'next/navigation';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { getDoctorProfilePath, getVisibleDoctors } from '@/app/utils/doctorProfilePath';
 import { getSeoMetadata } from '@/app/utils/seoMetadata';
 
+const visibleDoctors = getVisibleDoctors(doctorsData);
 const GENETIC_EXPERT_SLUGS = new Set([
   'dr-alpana-razdan',
   'dr-ranjana-mishra-ivf-specialist',
@@ -15,6 +16,9 @@ const isGeneticExpertDoctor = (doctor) => GENETIC_EXPERT_SLUGS.has(doctor?.newSl
 
 export async function generateMetadata({ params }) {
   const { doctorSlug } = await params;
+  const doctor = visibleDoctors.find((d) => d.newSlug === doctorSlug && isGeneticExpertDoctor(d));
+  if (!doctor) return { title: 'Not Found' };
+
   const seoMetadata = await getSeoMetadata({
     pageUrl: `/genetic-expert/${doctorSlug}`,
     hierarchyCandidates: [['Doctors', 'All IVF Specialists - Profiles'], ['Doctors'], []],
@@ -22,9 +26,6 @@ export async function generateMetadata({ params }) {
   if (seoMetadata?.title || seoMetadata?.description) {
     return seoMetadata;
   }
-
-  const doctor = doctorsData.find((d) => d.newSlug === doctorSlug && isGeneticExpertDoctor(d));
-  if (!doctor) return { title: 'Not Found' };
 
   return {
     title: `${doctor.name} | ${doctor.subtitle} | Seeds of Innocens`,
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }) {
 }
 
 export async function generateStaticParams() {
-  return doctorsData
+  return visibleDoctors
     .filter((d) => isGeneticExpertDoctor(d))
     .map((d) => ({
       doctorSlug: d.newSlug,
@@ -44,10 +45,10 @@ export async function generateStaticParams() {
 
 const GeneticExpertDoctorPage = async ({ params }) => {
   const { doctorSlug } = await params;
-  const doctor = doctorsData.find((d) => d.newSlug === doctorSlug && isGeneticExpertDoctor(d));
+  const doctor = visibleDoctors.find((d) => d.newSlug === doctorSlug && isGeneticExpertDoctor(d));
   if (!doctor) notFound();
 
-  const otherDoctors = doctorsData
+  const otherDoctors = visibleDoctors
     .filter((d) => d.slug !== doctor.slug)
     .slice(0, 5)
     .map((d) => ({

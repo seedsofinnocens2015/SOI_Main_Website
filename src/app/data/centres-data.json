@@ -1915,6 +1915,7 @@
       "doctors": [
         {
           "name": "Dr. Pallavi Shrivastava",
+          "hidden": true,
           "subtitle": "IVF Specialist",
           "image": "/assets/img/Doctors/pallavi.jpg",
           "experience": "8+ Years",

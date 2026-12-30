@@ -12,7 +12,7 @@ import { getAssetPath } from '@/app/utils/assetPath';
 import { accentHeadingsInHtml } from '@/app/utils/accentHeadingsInHtml';
 import { getBlogPostMetadata } from '@/app/utils/blogSeo';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { findDoctorByName, getDoctorProfilePath, isDoctorAuthorHidden } from '@/app/utils/doctorProfilePath';
 import { permanentRedirect } from 'next/navigation';
 import { getIvfCostBySlug } from '@/app/utils/ivfCostData';
 import { getAllCenterBlogs, getCenterBlogBySlug } from '@/app/utils/centerBlogData';
@@ -62,8 +62,9 @@ const BlogDetailPage = async ({ params }) => {
   const slug = decodeRouteSlug(resolvedParams?.slug);
 
   const blog = blogsData.blogs.find((b) => b.slug === slug);
-  const doctor = blog && blog.author?.toLowerCase() !== 'admin'
-    ? doctorsData.find(d => d.name?.toLowerCase().trim() === blog.author?.toLowerCase().trim())
+  const hideAuthor = Boolean(blog && isDoctorAuthorHidden(blog.author, doctorsData));
+  const doctor = blog && !hideAuthor && blog.author?.toLowerCase() !== 'admin'
+    ? findDoctorByName(blog.author, doctorsData)
     : null;
 
   if (!blog) {
@@ -213,7 +214,7 @@ const BlogDetailPage = async ({ params }) => {
                         {blog.readTime}
                       </span>
                     </div>
-                    {blog.author ? (
+                    {blog.author && !hideAuthor ? (
                       <div
                         style={{
                           backgroundColor: '#ffeaf0',

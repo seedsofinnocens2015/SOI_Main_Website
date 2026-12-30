@@ -118,7 +118,7 @@ const BestIVFCentre = ({
     ];
 
     const services = injectedServices || defaultServices;
-    const centerDoctors = center?.doctors || [];
+    const centerDoctors = (center?.doctors || []).filter((doctor) => !doctor?.hidden);
 
     // Header Data
     const headingData = {

@@ -7,7 +7,7 @@ import AccentHeading from '@/app/Components/AccentHeading';
 import { getAssetPath } from '@/app/utils/assetPath';
 import { accentHeadingsInHtml } from '@/app/utils/accentHeadingsInHtml';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { findDoctorByName, getDoctorProfilePath, isDoctorAuthorHidden } from '@/app/utils/doctorProfilePath';
 import { getAllIvfCosts, getIvfCostBySlug } from '@/app/utils/ivfCostData';
 import { getSeoMetadata } from '@/app/utils/seoMetadata';
 import SeoRawHead from '@/app/Components/SeoRawHead';
@@ -88,11 +88,10 @@ const CostDetailPage = async ({ params }) => {
   const costItem = getIvfCostBySlug(slug);
   const allCosts = getAllIvfCosts();
 
+  const hideAuthor = Boolean(costItem && isDoctorAuthorHidden(costItem.author, doctorsData));
   const doctor =
-    costItem && costItem.author?.toLowerCase() !== 'admin'
-      ? doctorsData.find(
-          (d) => d.name?.toLowerCase().trim() === costItem.author?.toLowerCase().trim()
-        )
+    costItem && !hideAuthor && costItem.author?.toLowerCase() !== 'admin'
+      ? findDoctorByName(costItem.author, doctorsData)
       : null;
 
   if (!costItem) {
@@ -245,7 +244,7 @@ const CostDetailPage = async ({ params }) => {
                       )}
                     </div>
 
-                    {costItem.author && (
+                    {costItem.author && !hideAuthor && (
                       <div
                         style={{
                           backgroundColor: '#ffeaf0',

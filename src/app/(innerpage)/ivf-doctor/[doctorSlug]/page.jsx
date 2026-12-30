@@ -3,13 +3,19 @@ import Section from '@/app/Components/Section';
 import DoctorDetailsSection from '@/app/Components/DoctorDetailsSection';
 import { notFound } from 'next/navigation';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { getDoctorProfilePath, getVisibleDoctors } from '@/app/utils/doctorProfilePath';
 import { getSeoMetadata } from '@/app/utils/seoMetadata';
 
+const visibleDoctors = getVisibleDoctors(doctorsData);
 const SURGICAL_FORM_DOCTOR_SLUGS = new Set(['dr-pratik-kakani', 'dr-garima-sinha']);
 
 export async function generateMetadata({ params }) {
   const { doctorSlug } = await params;
+  const doctor = visibleDoctors.find(
+    (d) => d.newSlug === doctorSlug || doctorSlug === d.slug + '-ivf-specialist'
+  );
+  if (!doctor) return { title: 'Not Found' };
+
   const seoMetadata = await getSeoMetadata({
     pageUrl: `/ivf-doctor/${doctorSlug}`,
     hierarchyCandidates: [['Doctors', 'All IVF Specialists - Profiles'], ['Doctors'], []],
@@ -18,10 +24,6 @@ export async function generateMetadata({ params }) {
     return seoMetadata;
   }
 
-  const doctor = doctorsData.find(
-    (d) => d.newSlug === doctorSlug || doctorSlug === d.slug + '-ivf-specialist'
-  );
-  if (!doctor) return { title: 'Not Found' };
   return {
     title: `${doctor.name} | ${doctor.subtitle} | Seeds of Innocens`,
     description: doctor.description
@@ -31,19 +33,19 @@ export async function generateMetadata({ params }) {
 }
 
 export async function generateStaticParams() {
-  return doctorsData.map((d) => ({
+  return visibleDoctors.map((d) => ({
     doctorSlug: d.newSlug || d.slug + '-ivf-specialist',
   }));
 }
 
 const DoctorPage = async ({ params }) => {
   const { doctorSlug } = await params;
-  const doctor = doctorsData.find(
+  const doctor = visibleDoctors.find(
     (d) => d.newSlug === doctorSlug || doctorSlug === d.slug + '-ivf-specialist'
   );
   if (!doctor) notFound();
 
-  const otherDoctors = doctorsData
+  const otherDoctors = visibleDoctors
     .filter((d) => d.slug !== doctor.slug)
     .slice(0, 5)
     .map((d) => ({

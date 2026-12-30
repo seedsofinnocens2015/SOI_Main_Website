@@ -10,7 +10,7 @@ import AccentHeading from '@/app/Components/AccentHeading';
 import { FaArrowRight, FaCalendarAlt, FaClock, FaTag, FaUser } from 'react-icons/fa';
 import { getAssetPathClient } from '@/app/utils/assetPath';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { findDoctorByName, getDoctorProfilePath, isDoctorAuthorHidden } from '@/app/utils/doctorProfilePath';
 
 const categoryRoutes = {
   fertility: '/blogs/fertility',
@@ -147,8 +147,9 @@ export default function BlogsCategoryPage({
 
           <div className="row cs_gap_y_30" style={{ gap: '30px 0' }}>
             {visibleBlogs.map((blog, index) => {
-              const doctor = !showMediaInquiry && blog.author?.toLowerCase() !== 'admin'
-                ? doctorsData.find(d => d.name?.toLowerCase().trim() === blog.author?.toLowerCase().trim())
+              const hideAuthor = isDoctorAuthorHidden(blog.author, doctorsData);
+              const doctor = !showMediaInquiry && !hideAuthor && blog.author?.toLowerCase() !== 'admin'
+                ? findDoctorByName(blog.author, doctorsData)
                 : null;
                 
               return (
@@ -175,7 +176,7 @@ export default function BlogsCategoryPage({
                         <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><FaClock style={{ fontSize: '12px' }} />{blog.readTime}</span>
                       </div>
                       
-                      {!showMediaInquiry && (
+                      {!showMediaInquiry && !hideAuthor && blog.author && (
                         <div style={{ backgroundColor: '#ffeaf0', borderRadius: '8px', padding: '10px 15px', marginBottom: '15px', display: 'flex', alignItems: 'center', gap: '15px' }}>
                           {doctor && (
                             <div style={{ flexShrink: 0 }}>

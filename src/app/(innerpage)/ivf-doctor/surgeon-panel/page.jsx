@@ -5,7 +5,7 @@ import IVFContentSection from '@/app/Components/IVFContentSection';
 import AccentHeading from '@/app/Components/AccentHeading';
 import React from 'react';
 import doctorsData from '@/app/data/doctors-data.json';
-import { getDoctorProfilePath } from '@/app/utils/doctorProfilePath';
+import { getDoctorProfilePath, getVisibleDoctors } from '@/app/utils/doctorProfilePath';
 import { getSeoMetadata } from '@/app/utils/seoMetadata';
 
 
@@ -30,7 +30,7 @@ const page = () => {
     return location;
   };
 
-  const sliderData = doctorsData.map((doctor) => ({
+  const sliderData = getVisibleDoctors(doctorsData).map((doctor) => ({
     name: doctor.name,
     profession: doctor.subtitle,
     imageUrl: doctor.image,
