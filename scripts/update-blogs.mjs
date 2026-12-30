@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "usg-scan-what-does-it-mean",
-    title: "USG Scan: What Does It Mean, and When Do You Need One?",
-    excerpt: "USG is a term which is commonly used in medical terms, especially in Gynecology, pregnancy, and Fertility treatments. This enables Doctors to see into the body and check the health of internal organs and to see how the baby is developing in the womb.",
+    id: "follicular-study",
+    title: "What Is a Follicular Study? How Does It Help Track Ovulation?",
+    excerpt: "You have had three or four scans in a week. Your file now says things such as “RO 18 X 17mm,” and you are not sure whether that is good news. This blog explains how to read a follicular study report, what the usual numbers look like, and when to ask your doctor more questions.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/usg-scan-what-does-it-mean.png",
-    date: "December 28, 2026",
-    author: "Dr. Nivedita Nehal",
-    category: "IVF Process",            
-    readTime: "11 min read",
-    slug: "usg-scan-what-does-it-mean"
+    image: "/assets/img/Blogs/follicular-study.png",
+    date: "December 29, 2026",
+    author: "Dr. Lisha Singh",
+    category: "Treatment Guides",            
+    readTime: "10 min read",
+    slug: "follicular-study"
   }
 ];
 
