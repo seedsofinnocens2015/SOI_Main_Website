@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "follicular-study",
-    title: "What Is a Follicular Study? How Does It Help Track Ovulation?",
-    excerpt: "You have had three or four scans in a week. Your file now says things such as “RO 18 X 17mm,” and you are not sure whether that is good news. This blog explains how to read a follicular study report, what the usual numbers look like, and when to ask your doctor more questions.",
+    id: "get-periods-immediately",
+    title: "How to Get Periods Immediately? Causes of Delayed Periods and What to Do",
+    excerpt: "There’s a wedding or a holiday coming up, or maybe your period is 10 days late, and you keep looking at the calendar. It’s easy to see why people want to know how to make their period start. Unfortunately, there is nothing that will make your period start in one hour or overnight.This blog is all about how to Get Periods Immediately and home remedies to get periods early.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/follicular-study.png",
-    date: "December 29, 2026",
-    author: "Dr. Lisha Singh",
+    image: "/assets/img/Blogs/get-periods-immediately.png",
+    date: "December 30, 2026",
+    author: "Dr. Aditi Bhatnagar",
     category: "Treatment Guides",            
-    readTime: "10 min read",
-    slug: "follicular-study"
+    readTime: "11 min read",
+    slug: "get-periods-immediately"
   }
 ];
 
