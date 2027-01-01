@@ -6,19 +6,25 @@
  * 1) <h3>Frequently Asked Questions</h3> followed by <h4> or <h5> questions
  * 2) <h3>Frequently Asked Questions</h3> followed by <p><strong>1. Question</strong><br/>Answer</p>
  * 3) <p><strong>Frequently Asked Questions</strong></p> followed by <h4> questions
+ * 4) Hindi equivalents: "अक्सर पूछे जाने वाले प्रश्न" / "अक्सर पूछे जाने वाले सवाल"
  */
 export function extractFaqsFromBlogHtml(html) {
   if (!html || typeof html !== 'string') {
-    return { beforeHtml: html, faqs: [], afterHtml: '' };
+    return { beforeHtml: html, faqs: [], afterHtml: '', faqHeading: '' };
   }
 
-  // Heading pattern matching "Frequently Asked Questions"
-  const faqHeadingRegex = /(?:<(h[2-4])[^>]*?>([^<]*?Frequently Asked Questions[^<]*?)<\/\1>|<p[^>]*?>\s*<strong>\s*Frequently Asked Questions\s*<\/strong>\s*<\/p>)/i;
+  // Heading pattern matching "Frequently Asked Questions" or Hindi equivalents
+  const faqHeadingPhrase = '(?:Frequently Asked Questions|अक्सर\\s+पूछे\\s+जाने\\s+वाले\\s+(?:प्रश्न|सवाल))';
+  const faqHeadingRegex = new RegExp(
+    `(?:<(h[2-4])[^>]*?>([^<]*?${faqHeadingPhrase}[^<]*?)<\\/\\1>|<p[^>]*?>\\s*<strong>\\s*([^<]*?${faqHeadingPhrase}[^<]*?)\\s*<\\/strong>\\s*<\\/p>)`,
+    'i'
+  );
   const match = html.match(faqHeadingRegex);
   if (!match) {
-    return { beforeHtml: html, faqs: [], afterHtml: '' };
+    return { beforeHtml: html, faqs: [], afterHtml: '', faqHeading: '' };
   }
 
+  const faqHeading = (match[2] || match[3] || '').replace(/\s+/g, ' ').trim();
   const headingIndex = match.index;
   const beforeHtml = html.substring(0, headingIndex);
   const remaining = html.substring(headingIndex + match[0].length);
@@ -73,5 +79,5 @@ export function extractFaqsFromBlogHtml(html) {
     }
   }
 
-  return { beforeHtml, faqs, afterHtml };
+  return { beforeHtml, faqs, afterHtml, faqHeading };
 }

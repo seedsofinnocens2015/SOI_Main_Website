@@ -271,7 +271,12 @@ const BlogDetailPage = async ({ params }) => {
 
 
                   {(() => {
-                    const { beforeHtml, faqs, afterHtml } = extractFaqsFromBlogHtml(blog.content);
+                    const { beforeHtml, faqs, afterHtml, faqHeading } = extractFaqsFromBlogHtml(blog.content);
+                    const headingText = faqHeading || 'Frequently Asked Questions';
+                    const headingWords = headingText.split(/\s+/).filter(Boolean);
+                    const headingMid = Math.ceil(headingWords.length / 2);
+                    const headingStart = headingWords.slice(0, headingMid).join(' ');
+                    const headingRest = headingWords.slice(headingMid).join(' ');
 
                     return (
                       <>
@@ -294,8 +299,13 @@ const BlogDetailPage = async ({ params }) => {
                               className="cs_ivf_content_heading cs_blog_body_heading"
                               style={{ textAlign: 'left', marginBottom: '20px' }}
                             >
-                              <span className="cs_heading_accent_start">Frequently Asked</span>{' '}
-                              <span>Questions</span>
+                              <span className="cs_heading_accent_start">{headingStart}</span>
+                              {headingRest ? (
+                                <>
+                                  {' '}
+                                  <span>{headingRest}</span>
+                                </>
+                              ) : null}
                             </h3>
                             <BlogFaqAccordion faqs={faqs} />
                           </div>

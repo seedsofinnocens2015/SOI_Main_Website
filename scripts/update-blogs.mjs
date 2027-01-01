@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "get-periods-immediately",
-    title: "How to Get Periods Immediately? Causes of Delayed Periods and What to Do",
-    excerpt: "There’s a wedding or a holiday coming up, or maybe your period is 10 days late, and you keep looking at the calendar. It’s easy to see why people want to know how to make their period start. Unfortunately, there is nothing that will make your period start in one hour or overnight.This blog is all about how to Get Periods Immediately and home remedies to get periods early.",
+    id: "uterus-meaning-in-hindi",
+    title: "Uterus Meaning in Hindi: गर्भाशय क्या है और इसका क्या काम है?",
+    excerpt: "मैंने एक अल्ट्रासाउंड करवाया है और इसमें लिखा है की मेरे पास एक बड़ा या फाइब्रॉयड यूटेरस है। जब आप चिकित्सा संबंधी बातें पढ़ते हैं तो ऐसा पढ़ना किसी को भी डरा सकता है की क्या उनके यूटेरस में कुछ गड़बड़ है?क्या यह बच्चे पैदा करने में समस्या पैदा कर सकता है? क्या इसका कोई इलाज है?",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/get-periods-immediately.png",
-    date: "December 30, 2026",
-    author: "Dr. Aditi Bhatnagar",
-    category: "Treatment Guides",            
-    readTime: "11 min read",
-    slug: "get-periods-immediately"
+    image: "/assets/img/Blogs/uterus-meaning-in-hindi.png",
+    date: "December 31, 2026",
+    author: "Dr. Kriti Prasad",
+    category: "Women's Health",            
+    readTime: "12 min read",
+    slug: "uterus-meaning-in-hindi"
   }
 ];
 
