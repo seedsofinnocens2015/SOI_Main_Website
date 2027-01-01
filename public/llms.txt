@@ -1,0 +1,121 @@
+# Seeds of Innocens IVF
+
+> Seeds of Innocens IVF is one of India's leading fertility hospital and IVF clinic chains, founded in 2015 by Dr. Gauri Agarwal and Dr. Rajat Arora. With over 35 centres across India and international locations, 30+ dedicated fertility specialists, 21,000+ healthy babies delivered, and a 78% reported success rate, the organization provides evidence-based IVF, ICSI, IUI, genetic testing (PGT-A, PGT-M, PGT-SR), male infertility care, fertility preservation, maternal-fetal medicine, and minimally invasive reproductive surgeries.
+
+- Headquarters: 3, opposite Aurobindo College, MMTC Colony, Malviya Nagar, New Delhi, Delhi 110017, India
+- Phone: +91-9810350512
+- Email: info@seedsofinnocence.com
+- Opening Hours: Monday - Sunday, 9:00 AM - 7:00 PM IST
+- Website: https://www.seedsofinnocens.com/
+- Surgical Centre Subdomain: https://soisurgicalcentre.seedsofinnocens.com/
+
+## Key Pages
+
+- [Home](https://www.seedsofinnocens.com/): Overview of fertility services, success metrics, doctors, centres, and appointment booking.
+- [Our Story](https://www.seedsofinnocens.com/about/our-story/): Background and milestones since founding in 2015.
+- [Vision, Mission & Values](https://www.seedsofinnocens.com/about/vision-mission-values/): Clinical philosophy and patient care values.
+- [Leadership Team](https://www.seedsofinnocens.com/about/leadership-team/): Founders and executive leadership.
+- [Success Rates](https://www.seedsofinnocens.com/about/success-rates/): Outcomes overview and clinical standards.
+- [Embryology Lab & Technology](https://www.seedsofinnocens.com/about/embryology-lab-technology/): Lab capabilities including collaboration with the University of Ghent, Belgium.
+- [Awards & Accreditations](https://www.seedsofinnocens.com/about/awards-accreditations/): Recognitions and accreditations.
+- [Media & Press](https://www.seedsofinnocens.com/about/media-press/): News coverage and expert commentary.
+- [Our Surgical Center](https://www.seedsofinnocens.com/seeds-of-innocens-surgical-center/): Dedicated reproductive and gynecologic surgical centre.
+- [Our Doctors](https://www.seedsofinnocens.com/ivf-doctors/): Directory of fertility specialists and embryology experts.
+- [Dr. Gauri Agarwal](https://www.seedsofinnocens.com/dr-gauri-agarwal/): Founder & Director profile.
+- [Centre Locator](https://www.seedsofinnocens.com/contact/centre-locator/): Find nearby IVF centres across India and overseas.
+- [International Patients](https://www.seedsofinnocens.com/international-patients/): Fertility care coordination for international patients.
+- [IVF Cost Guide](https://www.seedsofinnocens.com/cost/): Overview of IVF treatment expenses across cities.
+
+## Fertility Treatments
+
+- [IVF (In-Vitro Fertilization)](https://www.seedsofinnocens.com/fertility-treatments/ivf/): Core assisted reproductive technology program.
+- [ICSI](https://www.seedsofinnocens.com/fertility-treatments/icsi/): Intracytoplasmic sperm injection for fertilization support.
+- [IUI](https://www.seedsofinnocens.com/fertility-treatments/iui/): Intrauterine insemination treatment.
+- [Blastocyst Transfer](https://www.seedsofinnocens.com/fertility-treatments/blastocyst-transfer/): Day 5–6 embryo culture and transfer.
+- [Ovulation Induction](https://www.seedsofinnocens.com/fertility-treatments/ovulation-induction/): Medically guided ovulation support.
+- [Follicular Monitoring](https://www.seedsofinnocens.com/fertility-treatments/follicular-monitoring/): Ultrasound tracking of ovarian follicles.
+- [Secondary Infertility](https://www.seedsofinnocens.com/fertility-treatments/secondary-infertility/): Diagnosis and care after a prior pregnancy.
+- [Egg Freezing](https://www.seedsofinnocens.com/ivf-procedures-preservation/egg-freezing/): Fertility preservation through oocyte vitrification.
+- [Embryo Freezing](https://www.seedsofinnocens.com/ivf-procedures-preservation/embryo-freezing/): Embryo cryopreservation for future transfers.
+- [Cryopreservation](https://www.seedsofinnocens.com/ivf-procedures-preservation/cryopreservation/): Egg, sperm, and embryo storage.
+- [PRP & Ovarian Rejuvenation](https://www.seedsofinnocens.com/ivf-procedures-preservation/prp/): Platelet-Rich Plasma therapy for ovarian health.
+- [Donor Program](https://www.seedsofinnocens.com/ivf-procedures-preservation/donor-program/): Donor egg, sperm, and embryo programs.
+- [Surrogacy](https://www.seedsofinnocens.com/ivf-procedures-preservation/surrogacy/): Ethical, medically guided surrogacy support.
+
+## Male Infertility & Andrology
+
+- [Male Infertility Treatment in India](https://www.seedsofinnocens.com/male-infertility-treatments/male-infertility-treatment-in-india/): Overview of male fertility diagnosis and care.
+- [TESA / PESA](https://www.seedsofinnocens.com/male-infertility-treatments/tesa-pesa/): Surgical sperm retrieval procedures.
+- [Micro-TESE](https://www.seedsofinnocens.com/male-infertility-treatments/microtese/): Microsurgical testicular sperm extraction.
+- [Semen Analysis](https://www.seedsofinnocens.com/male-infertility-treatments/semen-analysis/): Diagnostic evaluation of sperm health.
+- [Azoospermia](https://www.seedsofinnocens.com/male-fertility-conditions/azoospermia/): Evaluation and treatment of absent sperm.
+- [Oligospermia](https://www.seedsofinnocens.com/male-fertility-conditions/oligospermia/): Low sperm count causes and care.
+- [Varicocele](https://www.seedsofinnocens.com/male-infertility-treatments/varicocele/): Varicocele diagnosis and management.
+
+## Genetic Testing & Screening
+
+- [Genetic Testing](https://www.seedsofinnocens.com/genetic-testing-screening/genetic-testing/): Comprehensive reproductive genetic diagnostics.
+- [PGT-A](https://www.seedsofinnocens.com/genetic-testing-screening/pgt-a/): Preimplantation genetic testing for aneuploidy.
+- [PGT-M](https://www.seedsofinnocens.com/genetic-testing-screening/pgt-m/): Testing for monogenic inherited disorders.
+- [PGT-SR](https://www.seedsofinnocens.com/genetic-testing-screening/pgt-sr/): Screening for chromosomal structural rearrangements.
+- [Couple Carrier Screening](https://www.seedsofinnocens.com/genetic-testing-screening/couple-carrier-screening/): Preconception genetic risk screening.
+- [Genetic Counselling](https://www.seedsofinnocens.com/genetic-testing-screening/genetic-factors/): Family history evaluation and risk counselling.
+
+## Surgeries, Maternal-Fetal Medicine & Conditions
+
+- [Hysteroscopy](https://www.seedsofinnocens.com/surgeries/hysteroscopy/): Minimally invasive uterine evaluation and treatment.
+- [Laparoscopy](https://www.seedsofinnocens.com/surgeries/laparoscopy/): Minimally invasive pelvic surgery.
+- [Maternal & Fetal Medicine](https://www.seedsofinnocens.com/maternal-fetal-medicine/maternal-and-fetal-medicine/): High-risk pregnancy scans and care.
+- [High-Risk Pregnancy](https://www.seedsofinnocens.com/maternal-fetal-medicine/high-risk-pregnancy/): Specialized obstetric monitoring.
+- [PCOD / PCOS](https://www.seedsofinnocens.com/reproductive-health-conditions/polycystic-ovary-disease-pcod/): Evaluation and fertility support for PCOD/PCOS.
+- [Endometriosis](https://www.seedsofinnocens.com/reproductive-health-conditions/endometriosis/): Diagnosis and fertility care for endometriosis.
+- [Blocked Fallopian Tubes](https://www.seedsofinnocens.com/reproductive-health-conditions/blocked-fallopian-tubes/): Management of tubal factor infertility.
+- [Recurrent Miscarriages](https://www.seedsofinnocens.com/reproductive-health-conditions/recurrent-miscarriages/): Workup and targeted fertility planning.
+
+## Key IVF Centres
+
+- [Malviya Nagar, Delhi (Flagship HQ)](https://www.seedsofinnocens.com/delhi/best-ivf-centre-in-malviyanagar/)
+- [Janakpuri, New Delhi](https://www.seedsofinnocens.com/delhi/best-ivf-centre-in-janakpuri/)
+- [Pitampura, New Delhi](https://www.seedsofinnocens.com/delhi/best-ivf-centre-in-pitampura/)
+- [Ghaziabad, Uttar Pradesh](https://www.seedsofinnocens.com/uttar-pradesh/best-ivf-centre-in-ghaziabad/)
+- [Lucknow, Uttar Pradesh](https://www.seedsofinnocens.com/uttar-pradesh/best-ivf-centre-in-lucknow/)
+- [Kanpur, Uttar Pradesh](https://www.seedsofinnocens.com/uttar-pradesh/best-ivf-centre-in-kanpur/)
+- [Agra, Uttar Pradesh](https://www.seedsofinnocens.com/uttar-pradesh/best-ivf-centre-in-agra/)
+- [Gorakhpur, Uttar Pradesh](https://www.seedsofinnocens.com/uttar-pradesh/best-ivf-centre-in-gorakhpur/)
+- [Meerut, Uttar Pradesh](https://www.seedsofinnocens.com/uttar-pradesh/best-ivf-centre-in-meerut/)
+- [Gurugram, Haryana](https://www.seedsofinnocens.com/haryana/best-ivf-centre-in-gurugram/)
+- [Faridabad, Haryana](https://www.seedsofinnocens.com/haryana/best-ivf-centre-in-faridabad/)
+- [Patna, Bihar](https://www.seedsofinnocens.com/bihar/best-ivf-centre-in-patna/)
+- [Muzaffarpur, Bihar](https://www.seedsofinnocens.com/bihar/best-ivf-centre-in-muzaffarpur/)
+- [Ranchi, Jharkhand](https://www.seedsofinnocens.com/jharkhand/best-ivf-centre-in-ranchi/)
+- [Dhanbad, Jharkhand](https://www.seedsofinnocens.com/jharkhand/best-ivf-centre-in-dhanbad/)
+- [Bokaro, Jharkhand](https://www.seedsofinnocens.com/jharkhand/best-ivf-centre-in-bokaro/)
+- [Haldwani, Uttarakhand](https://www.seedsofinnocens.com/uttarakhand/best-ivf-centre-in-haldwani/)
+- [Guwahati, Assam](https://www.seedsofinnocens.com/assam/best-ivf-centre-in-guwahati/)
+- [Kochi, Kerala](https://www.seedsofinnocens.com/kerala/best-ivf-centre-in-kochi/)
+- [Kasaragod, Kerala](https://www.seedsofinnocens.com/kerala/best-ivf-centre-in-kasaragod/)
+- [Kolkata, West Bengal](https://www.seedsofinnocens.com/west-bengal/best-ivf-centre-in-kolkata/)
+- [Jammu, Jammu & Kashmir](https://www.seedsofinnocens.com/jammu-kashmir/best-ivf-centre-in-jammu/)
+- [Srinagar, Jammu & Kashmir](https://www.seedsofinnocens.com/jammu-kashmir/best-ivf-centre-in-srinagar/)
+- [Mabela, Muscat, Oman](https://www.seedsofinnocens.com/best-ivf-centre-in-mabela-muscat/)
+
+## Patient Resources & Contact
+
+- [Book Appointment](https://www.seedsofinnocens.com/contact/book-appointment/): Schedule a fertility consultation.
+- [Request a Call Back](https://www.seedsofinnocens.com/contact/call-back-form/): Ask a care coordinator to call back.
+- [FAQs](https://www.seedsofinnocens.com/resources/faqs/): Common female, male, genetic, and learning FAQs.
+- [Fertility Calculators](https://www.seedsofinnocens.com/resources/fertility-calculator/): Ovulation, period, pregnancy, and BMI calculators.
+- [IVF Process & Patient Journey](https://www.seedsofinnocens.com/resources/ivf-process-patient-journey/): Step-by-step overview of an IVF cycle.
+- [Blogs](https://www.seedsofinnocens.com/blogs/): Educational articles on fertility and reproductive health.
+- [Training Academy](https://www.seedsofinnocens.com/training-academy/): Clinical embryology, biopsy, and surgical training programs.
+- [Careers](https://www.seedsofinnocens.com/contact/careers/): Open positions at Seeds of Innocens IVF.
+- [Privacy Policy](https://www.seedsofinnocens.com/privacy-policy/)
+- [Terms & Conditions](https://www.seedsofinnocens.com/terms-and-conditions/)
+- [Disclaimer](https://www.seedsofinnocens.com/disclaimer/)
+
+## Optional / Agent & Machine Discovery
+
+- [Homepage in Markdown](https://www.seedsofinnocens.com/index.md): Markdown version of the homepage (also served at `/` when requesting `Accept: text/markdown`).
+- [MCP Server Card](https://www.seedsofinnocens.com/.well-known/mcp/server-card.json): SEP-1649 discovery card for the public read-only MCP server.
+- [MCP Endpoint](https://www.seedsofinnocens.com/api/mcp/): Streamable HTTP JSON-RPC 2.0 endpoint exposing centre, treatment, doctor, and contact lookup tools.
+- [XML Sitemap](https://www.seedsofinnocens.com/sitemap.xml): Full index of public URLs.

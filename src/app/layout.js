@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 import AnalyticsPageView from "./Components/AnalyticsPageView";
 import DelayedScripts from "./Components/DelayedScripts";
+import WebMcpTools from "./Components/WebMcpTools";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -49,6 +50,8 @@ export default function RootLayout({ children }) {
           name="google-site-verification"
           content="iAd3RUa8JayEre7QPIc6iin9VYOKrIzF1E5DMyhrzv0"
         />
+        <link rel="describedby" type="text/plain" href="/llms.txt" />
+        <link rel="alternate" type="text/markdown" href="/index.md" />
         {/* Preconnect to origins that gate the LCP/critical path */}
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://connect.facebook.net" />
@@ -226,6 +229,7 @@ export default function RootLayout({ children }) {
         <Suspense fallback={null}>
           <AnalyticsPageView />
         </Suspense>
+        <WebMcpTools />
         {children}
       </body>
     </html>

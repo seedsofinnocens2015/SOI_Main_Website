@@ -1,12 +1,24 @@
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  '@id': 'https://www.seedsofinnocens.com/#organization',
   name: 'Seeds Of Innocens IVF',
-  url: 'https://seedsofinnocens.com/',
-  logo: 'https://seedsofinnocens.com/assets/img/Header%20Logo.svg',
+  url: 'https://www.seedsofinnocens.com/',
+  logo: 'https://www.seedsofinnocens.com/assets/img/Header%20Logo.svg',
+  telephone: '+91-9810350512',
+  email: 'info@seedsofinnocence.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress:
+      '3, opposite Aurobindo College, MMTC Colony, Malviya Nagar',
+    addressLocality: 'New Delhi',
+    addressRegion: 'Delhi',
+    postalCode: '110017',
+    addressCountry: 'IN',
+  },
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '09810350512',
+    telephone: '+91-9810350512',
     contactType: 'customer service',
     contactOption: 'TollFree',
     areaServed: 'IN',
@@ -31,11 +43,12 @@ const graphSchema = {
       description:
         'Seeds of Innocens IVF is a leading fertility clinic offering IVF, ICSI, IUI and test tube baby treatments. Find trusted care and high success rates.',
       url: 'https://www.seedsofinnocens.com',
-      telephone: '9810350512',
+      telephone: '+91-9810350512',
+      email: 'info@seedsofinnocence.com',
       logo: 'https://www.seedsofinnocens.com/assets/img/Header%20Logo.svg',
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '9810350512',
+        telephone: '+91-9810350512',
         contactType: 'Customer Support',
         contactOption: 'TollFree',
         availableLanguage: ['Hindi', 'English', 'Malayalam'],

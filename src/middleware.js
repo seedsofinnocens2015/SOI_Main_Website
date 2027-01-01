@@ -1,5 +1,10 @@
 // src/middleware.js
 import { NextResponse } from 'next/server';
+import {
+  AGENT_LINK_HEADER,
+  HOMEPAGE_MARKDOWN,
+  prefersMarkdown,
+} from './app/utils/siteMarkdown';
 
 export function middleware(request) {
   const { pathname } = request.nextUrl;
@@ -33,6 +38,26 @@ export function middleware(request) {
     const url = request.nextUrl.clone();
     url.pathname = '/ivf-doctors/';
     return NextResponse.redirect(url, 301);
+  }
+
+  // 4. Homepage content negotiation (Markdown for agents) + RFC 8288 Link discovery headers
+  if (pathname === '/' || pathname === '') {
+    if (prefersMarkdown(request.headers.get('accept'))) {
+      return new NextResponse(HOMEPAGE_MARKDOWN, {
+        status: 200,
+        headers: {
+          'Content-Type': 'text/markdown; charset=utf-8',
+          Vary: 'Accept',
+          Link: AGENT_LINK_HEADER,
+          'Cache-Control': 'public, max-age=300, s-maxage=300',
+        },
+      });
+    }
+
+    const response = NextResponse.next();
+    response.headers.set('Link', AGENT_LINK_HEADER);
+    response.headers.set('Vary', 'Accept');
+    return response;
   }
 
   return NextResponse.next();

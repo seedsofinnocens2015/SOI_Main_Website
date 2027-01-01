@@ -1,0 +1,46 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.0",
+  "name": "Seeds of Innocens IVF",
+  "description": "Public read-only MCP server for Seeds of Innocens IVF providing centre locations, fertility specialists, treatment catalog, and official contact information.",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "seedsofinnocens-mcp",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.seedsofinnocens.com/api/mcp/"
+  },
+  "endpoint": "https://www.seedsofinnocens.com/api/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.seedsofinnocens.com/api/mcp/"
+    }
+  ],
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "search_centres",
+      "description": "Search Seeds of Innocens IVF centres by city, state, or country."
+    },
+    {
+      "name": "list_fertility_treatments",
+      "description": "List fertility treatments, genetic testing services, male infertility services, and surgeries."
+    },
+    {
+      "name": "find_doctors",
+      "description": "Search Seeds of Innocens fertility specialists by name or location."
+    },
+    {
+      "name": "get_contact_info",
+      "description": "Get official contact phone, email, headquarters address, opening hours, and booking links."
+    }
+  ],
+  "documentationUrl": "https://www.seedsofinnocens.com/llms.txt"
+}
