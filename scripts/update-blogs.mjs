@@ -59,16 +59,16 @@ const NEW_BLOGS = [
 
   // --- EXAMPLE 3: STANDARD BLOG ENTRY (Goes to blogs.json) ---
   {
-    id: "uterus-meaning-in-hindi",
-    title: "Uterus Meaning in Hindi: गर्भाशय क्या है और इसका क्या काम है?",
-    excerpt: "मैंने एक अल्ट्रासाउंड करवाया है और इसमें लिखा है की मेरे पास एक बड़ा या फाइब्रॉयड यूटेरस है। जब आप चिकित्सा संबंधी बातें पढ़ते हैं तो ऐसा पढ़ना किसी को भी डरा सकता है की क्या उनके यूटेरस में कुछ गड़बड़ है?क्या यह बच्चे पैदा करने में समस्या पैदा कर सकता है? क्या इसका कोई इलाज है?",
+    id: "egg-white-discharge-in-early-pregnancy",
+    title: "Egg White Discharge in Early Pregnancy: Is It Normal or a Sign of Pregnancy?",
+    excerpt: "When there is a change in your vaginal discharge it makes you wonder if your body is going through something new. You might see some clear stretchy discharge like raw egg whites. If you are trying to get pregnant then after missing your period you may wonder if this could be a sign of pregnancy.",
     contentFile: "scripts/blog-content/dummy-blog.html",
-    image: "/assets/img/Blogs/uterus-meaning-in-hindi.png",
-    date: "December 31, 2026",
+    image: "/assets/img/Blogs/egg-white-discharge-in-early-pregnancy.png",
+    date: "January 1, 2027",
     author: "Dr. Kriti Prasad",
     category: "Women's Health",            
-    readTime: "12 min read",
-    slug: "uterus-meaning-in-hindi"
+    readTime: "8 min read",
+    slug: "egg-white-discharge-in-early-pregnancy"
   }
 ];
 
